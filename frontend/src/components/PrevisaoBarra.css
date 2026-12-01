@@ -1,0 +1,61 @@
+.previsao-barra {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.previsao-trilho {
+    display: flex;
+    height: 14px;
+    border-radius: 999px;
+    overflow: hidden;
+    gap: 2px;
+}
+
+.previsao-empate {
+    background: #B8C2BC;
+}
+
+.previsao-legenda {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    font-size: 14px;
+    color: var(--texto-suave);
+}
+
+.previsao-legenda span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.previsao-legenda strong {
+    color: var(--texto);
+}
+
+.previsao-legenda i {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+}
+
+.previsao-barra.compacta {
+    gap: 5px;
+}
+
+.previsao-barra.compacta .previsao-trilho {
+    height: 6px;
+}
+
+.previsao-barra.compacta .previsao-legenda {
+    font-size: 11px;
+    gap: 4px 10px;
+}
+
+/* espaço da previsão dentro do card da lista de partidas */
+.partida-previsao {
+    margin-top: 12px;
+}

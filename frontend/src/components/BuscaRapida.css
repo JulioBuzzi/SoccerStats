@@ -1,0 +1,79 @@
+.busca {
+    position: relative;
+    width: 230px;
+}
+
+.busca-icone {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--verde-escuro);
+    pointer-events: none;
+}
+
+.busca input {
+    width: 100%;
+    border: none;
+    border-radius: 999px;
+    padding: 8px 12px 8px 32px;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.92);
+    color: var(--texto);
+    outline: none;
+}
+
+.busca input:focus {
+    background: white;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.35);
+}
+
+.busca-resultados {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    width: max(100%, 280px);
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+    padding: 6px;
+    z-index: 20;
+}
+
+.busca-item {
+    display: grid;
+    grid-template-columns: 22px 1fr auto;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    background: none;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 8px;
+    font-size: 14px;
+    color: var(--texto);
+    text-align: left;
+    cursor: pointer;
+}
+
+.busca-item span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.busca-item small {
+    font-size: 11px;
+    color: var(--texto-suave);
+}
+
+.busca-item.selecionado {
+    background: var(--verde-claro);
+}
+
+.busca-vazio {
+    padding: 8px;
+    font-size: 13px;
+    color: var(--texto-suave);
+}

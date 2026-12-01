@@ -1,0 +1,80 @@
+.times-subtitulo {
+    color: var(--texto-suave);
+    margin: 4px 0 20px;
+}
+
+.times-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+}
+
+.time-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    background: white;
+    border: 1px solid var(--borda);
+    border-top: 5px solid var(--verde);
+    border-radius: 12px;
+    padding: 16px;
+    color: inherit;
+    text-decoration: none;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.time-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.time-card-topo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.time-card-topo > div {
+    display: flex;
+    flex-direction: column;
+}
+
+.time-card-nome {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.time-card-posicao {
+    font-size: 13px;
+    color: var(--texto-suave);
+}
+
+.time-card-numeros {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    padding: 10px 0;
+    border-top: 1px solid var(--fundo);
+    border-bottom: 1px solid var(--fundo);
+}
+
+.time-card-numeros div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.time-card-numeros strong {
+    font-size: 16px;
+}
+
+.time-card-numeros span {
+    font-size: 12px;
+    color: var(--texto-suave);
+}
+
+.time-ultimos-resultados {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+}

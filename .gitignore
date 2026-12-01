@@ -1,0 +1,13 @@
+# Java / Spring
+target/
+*.class
+
+# Node / React
+node_modules/
+dist/
+
+# Segredos e IDE
+.env
+*.env
+.idea/
+.vscode/

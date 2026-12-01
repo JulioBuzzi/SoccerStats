@@ -1,0 +1,18 @@
+.foto-arbitro {
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+    border: 3px solid var(--verde-claro);
+    background: var(--fundo);
+}
+
+.foto-arbitro-iniciais {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--verde);
+    border-color: var(--verde);
+    color: white;
+    font-weight: 700;
+}

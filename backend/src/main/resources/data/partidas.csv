@@ -1,0 +1,293 @@
+id_jogo,data,rodada,competicao,time_casa,time_fora,gols_casa,gols_fora,saldo_casa,resultado_casa,posse_casa_%,posse_fora_%,xG_casa,xG_fora,chutes_casa,chutes_fora,chutes_no_gol_casa,chutes_no_gol_fora,escanteios_casa,escanteios_fora,cartoes_amarelos_casa,cartoes_amarelos_fora,cartoes_vermelhos_casa,cartoes_vermelhos_fora,tempo_jogado,tempo_bola_rolando,%_bola_rolando,quantidade_paralizacoes,arbitro,estádio,Público,Renda
+J0001,28/01/2026,1,Brasileirão Série A,Atletico Mineiro,Palmeiras,2,2,0,Empate,52,48,"0,53","1,01",14,13,2,6,5,7,4,2,0,0,01:38:27,00:47:16,"48,01%",102,Bruno Arleu de Araujo,Arena MRV,25770,"1331907,88"
+J0002,28/01/2026,1,Brasileirão Série A,Coritiba,Bragantino,0,1,-1,Derrota,29,71,"0,31","2,77",8,30,2,10,1,5,1,6,1,1,01:40:05,00:47:59,"47,94%",96,Paulo Cesar Zanovelli da Silva,Couto Pereira,19535,588128
+J0003,28/01/2026,1,Brasileirão Série A,Internacional,Athletico Paranaense,0,1,-1,Derrota,71,29,"2,42","1,93",19,6,7,2,13,1,2,1,0,0,01:42:34,00:53:19,"51,98%",115,Flavio Rodrigues de Souza,Beira Rio,17264,"813216,5"
+J0004,28/01/2026,1,Brasileirão Série A,Vitoria,Remo,2,0,2,Vitória,42,58,"3,12","1,01",20,14,7,1,4,1,2,4,0,0,01:43:47,00:48:35,"46,81%",92,Ramon Abatti Abel,Barradao,16511,387892
+J0005,28/01/2026,1,Brasileirão Série A,Fluminense,Gremio,2,1,1,Vitória,51,49,"2,33","1,6",10,12,6,3,3,6,1,2,0,0,01:41:27,00:58:13,"57,38%",93,Davi de Oliveira Lacerda,Maracana,22986,972325
+J0006,28/01/2026,1,Brasileirão Série A,Chapecoense,Santos,4,2,2,Vitória,34,66,"1,83","1,32",8,25,4,5,1,14,3,3,0,0,01:37:56,00:53:38,"54,77%",107,Savio Pereira Sampaio,Arena Conda,17551,1007940
+J0007,28/01/2026,1,Brasileirão Série A,Corinthians,Bahia,1,2,-1,Derrota,59,41,"1,91","1,51",17,11,5,6,4,6,3,5,0,1,01:43:24,00:53:11,"51,43%",102,Anderson Daronco,Vila Belmiro,13577,1162555
+J0008,28/01/2026,1,Brasileirão Série A,Sao Paulo,Flamengo,2,1,1,Vitória,41,59,"0,78","2,4",10,15,4,5,2,6,0,0,0,1,01:41:20,00:58:25,"57,65%",85,Wilton Pereira Sampaio,Morumbi,27203,1543721
+J0009,29/01/2026,1,Brasileirão Série A,Mirassol,Vasco,2,1,1,Vitória,47,53,"0,68","0,61",13,13,4,5,5,5,2,1,0,0,01:40:07,00:55:33,"55,49%",93,Rodrigo Jose Pereira de Lima,Maiao,5883,180000
+J0010,29/01/2026,1,Brasileirão Série A,Botafogo,Cruzeiro,4,0,4,Vitória,46,54,"1,43","1,43",10,17,5,4,3,7,1,2,0,0,01:38:44,00:47:55,"48,53%",82,Matheus Delgado Candançan,Nilton Santos,16901,538780
+J0011,04/02/2026,2,Brasileirão Série A,Flamengo,Internacional,1,1,0,Empate,65,35,"1,73","0,76",18,9,5,5,4,3,4,3,0,0,01:47:01,00:55:58,"52,30%",93,Rodrigo Jose Pereira de Lima,Maracana,56421,3857425
+J0012,04/02/2026,2,Brasileirão Série A,Bragantino,Atletico Mineiro,1,0,1,Vitória,48,52,"1,42","0,44",19,12,5,2,6,12,3,2,0,0,01:41:55,00:55:58,"54,91%",103,Lucas Paulo Torezin,Cicero de Souza Marques,3459,129670
+J0013,04/02/2026,2,Brasileirão Série A,Remo,Mirassol,2,2,0,Empate,37,63,"1,48","1,76",18,8,7,5,4,4,2,2,0,0,01:45:00,00:51:23,"48,94%",108,Alex Gomes Stefano,Mangueirao,21118,1393400
+J0014,04/02/2026,2,Brasileirão Série A,Santos,Sao Paulo,1,1,0,Empate,50,50,"1,09","0,59",12,8,3,3,7,4,5,1,0,0,01:44:23,00:50:17,"48,17%",107,Anderson Daronco,Vila Belmiro,10280,"602735,63"
+J0015,04/02/2026,2,Brasileirão Série A,Gremio,Botafogo,5,3,2,Vitória,43,57,"3,46","1,15",14,9,8,4,4,2,0,3,0,0,01:46:04,00:52:10,"49,18%",81,Felipe Fernandes de Lima,Arena do Gremio,18340,"1384152,84"
+J0016,04/02/2026,2,Brasileirão Série A,Palmeiras,Vitoria,5,1,4,Vitória,60,40,"2,38","0,94",17,9,8,4,6,4,1,4,0,0,01:36:59,00:46:45,"48,20%",94,Savio Pereira Sampaio,Arena Barueri,8953,263547
+J0017,05/02/2026,2,Brasileirão Série A,Bahia,Fluminense,1,1,0,Empate,42,58,"1,23","1,84",19,13,5,4,6,4,0,3,1,0,01:45:15,00:56:16,"53,46%",91,Matheus Delgado Candançan,Fonte Nova,40310,"1288775,5"
+J0018,05/02/2026,2,Brasileirão Série A,Vasco,Chapecoense,1,1,0,Empate,67,33,"4,81","0,31",30,7,13,1,14,0,0,0,0,0,01:40:25,00:54:47,"54,56%",88,Wilton Pereira Sampaio,Sao Januario,15702,1046218
+J0019,05/02/2026,2,Brasileirão Série A,Cruzeiro,Coritiba,1,2,-1,Derrota,68,32,"0,9","2,35",19,10,4,2,12,2,3,2,0,0,01:41:52,00:55:19,"54,30%",102,Bruno Arleu de Araujo,Mineirao,15270,745534
+J0020,19/02/2026,2,Brasileirão Série A,Athletico Paranaense,Corinthians,0,1,-1,Derrota,56,44,"2,05","0,16",19,4,5,1,8,0,3,4,0,0,01:50:08,00:51:05,"46,38%",97,Rodrigo Jose Pereira de Lima,Arena da Baixada,16496,1137055
+J0021,10/02/2026,3,Brasileirão Série A,Vitoria,Flamengo,1,2,-1,Derrota,44,56,"1,65","0,52",10,6,3,2,7,2,3,4,0,0,01:40:58,00:48:36,"48,13%",118,Raphael Claus,Barradao,26983,843664
+J0022,11/02/2026,3,Brasileirão Série A,Chapecoense,Coritiba,3,3,0,Empate,51,49,"2,4",2,21,13,8,5,6,5,2,1,0,0,01:40:45,00:54:17,"53,88%",85,Wagner do Nascimento Magalhaes,Arena Conda,10578,438790
+J0023,11/02/2026,3,Brasileirão Série A,Cruzeiro,Mirassol,2,2,0,Empate,56,44,"2,42","1,56",20,9,11,4,9,0,3,2,1,0,01:49:37,00:47:16,"43,12%",91,Braulio da Silva Machado,Maiao,5143,145500
+J0024,11/02/2026,3,Brasileirão Série A,Atletico Mineiro,Remo,3,3,0,Empate,59,41,"2,75","2,38",18,18,8,6,6,5,0,2,0,0,01:44:22,00:50:30,"48,39%",108,Matheus Delgado Candançan,Arena MRV,16056,"727332,21"
+J0025,11/02/2026,3,Brasileirão Série A,Sao Paulo,Gremio,2,0,2,Vitória,58,42,"4,72","0,27",18,5,4,1,3,3,3,4,0,1,01:43:16,00:55:13,"53,47%",83,Savio Pereira Sampaio,Morumbi,18491,863361
+J0026,11/02/2026,3,Brasileirão Série A,Vasco,Bahia,0,1,-1,Derrota,62,38,"1,71","0,38",26,8,4,3,8,4,5,5,0,0,01:47:11,00:52:03,"48,56%",102,Paulo Cesar Zanovelli da Silva,Sao Januario,11477,727772
+J0027,12/02/2026,3,Brasileirão Série A,Athletico Paranaense,Santos,2,1,1,Vitória,56,44,"2,3","0,97",13,10,5,5,8,2,1,3,0,0,01:43:57,00:46:05,"44,33%",112,Ramon Abatti Abel,Arena da Baixada,26387,1388300
+J0028,12/02/2026,3,Brasileirão Série A,Fluminense,Botafogo,1,0,1,Vitória,48,52,"1,56","0,34",10,5,5,3,4,0,5,3,1,0,01:42:29,00:45:11,"44,09%",92,Rafael Rodrigo Klein,Maracana,30397,"1396716,5"
+J0029,12/02/2026,3,Brasileirão Série A,Corinthians,Bragantino,2,0,2,Vitória,60,40,"0,99","1,27",13,9,5,4,3,3,4,4,0,0,01:44:01,00:48:26,"46,56%",123,Felipe Fernandes de Lima,Neo Quimica Arena,26700,1571151
+J0030,12/02/2026,3,Brasileirão Série A,Internacional,Palmeiras,1,3,-2,Derrota,62,38,"2,15","0,91",26,11,4,7,16,4,1,1,0,0,01:43:58,00:52:52,"50,85%",106,Davi de Oliveira Lacerda,Beira Rio,20486,1031058
+J0031,25/02/2026,4,Brasileirão Série A,Bragantino,Athletico Paranaense,1,1,0,Empate,39,61,"0,64",1,7,18,3,6,2,7,5,2,2,0,01:44:37,00:44:11,"42,23%",106,Wagner do Nascimento Magalhaes,Cicero de Souza Marques,2378,67430
+J0032,25/02/2026,4,Brasileirão Série A,Remo,Internacional,1,1,0,Empate,41,59,"1,4","1,17",11,18,7,4,7,12,5,1,0,0,01:41:54,00:49:52,"48,94%",115,Bruno Arleu de Araujo,Mangueirao,21687,1156800
+J0033,25/02/2026,4,Brasileirão Série A,Coritiba,Sao Paulo,0,1,-1,Derrota,42,58,"0,9","1,32",18,9,2,5,3,7,4,3,0,0,01:45:06,00:51:54,"49,38%",96,Wilton Pereira Sampaio,Couto Pereira,27515,1377610
+J0034,25/02/2026,4,Brasileirão Série A,Cruzeiro,Corinthians,1,1,0,Empate,48,52,"0,74","0,22",11,4,3,2,5,3,3,3,1,0,01:41:24,00:47:44,"47,07%",104,Davi de Oliveira Lacerda,Mineirao,20267,"1155377,5"
+J0035,25/02/2026,4,Brasileirão Série A,Gremio,Atletico Mineiro,2,1,1,Vitória,63,37,"0,93","0,41",18,8,7,2,6,3,4,1,0,1,01:42:49,00:51:23,"49,98%",75,Raphael Claus,Arena do Gremio,15437,1056911
+J0036,25/02/2026,4,Brasileirão Série A,Palmeiras,Fluminense,2,1,1,Vitória,35,65,"1,59","1,23",14,18,6,7,5,11,3,4,0,0,01:47:14,00:53:04,"49,49%",98,Felipe Fernandes de Lima,Arena Barueri,10329,"353328,5"
+J0037,26/02/2026,4,Brasileirão Série A,Santos,Vasco,2,1,1,Vitória,40,60,"0,75","1,36",8,16,4,2,5,2,2,1,0,0,01:42:22,00:50:29,"49,32%",103,Rafael Rodrigo Klein,Vila Belmiro,8808,"539319,33"
+J0038,17/07/2026,4,Brasileirão Série A,Bahia,Chapecoense,2,0,2,Vitória,65,35,"1,42","0,4",16,10,6,2,10,6,2,0,0,0,01:38:06,00:53:57,"54,99%",94,Paulo Cesar Zanovelli da Silva,Fonte Nova,29242,"785419,3"
+J0039,23/07/2026,4,Brasileirão Série A,Botafogo,Vitoria,0,0,0,Empate,57,43,"1,34","0,45",19,5,6,1,9,3,1,1,0,0,01:37:50,00:47:56,"48,99%",104,Jonathan Benkenstein Pinheiro,Nilton Santos,16772,473220
+J0040,02/09/2026,4,Brasileirão Série A,Flamengo,Mirassol,2,0,2,Vitória,56,44,"1,91","0,7",14,8,4,2,9,7,0,2,0,0,01:40:12,01:05:52,"65,74%",90,Anderson Daronco,Maracana,60155,"3882407,5"
+J0041,10/03/2026,5,Brasileirão Série A,Mirassol,Santos,2,2,0,Empate,54,46,"1,49","1,76",20,16,9,2,6,7,2,2,0,0,01:43:09,00:50:52,"49,31%",89,Raphael Claus,Maiao,8152,506220
+J0042,11/03/2026,5,Brasileirão Série A,Atletico Mineiro,Internacional,1,0,1,Vitória,35,65,"0,76","1,81",7,19,4,8,2,14,2,2,0,0,01:41:18,00:50:50,"50,18%",121,Ramon Abatti Abel,Arena MRV,10132,"454202,85"
+J0043,11/03/2026,5,Brasileirão Série A,Bahia,Vitoria,1,1,0,Empate,63,37,"1,95","0,47",13,6,7,2,7,3,1,1,0,0,01:45:37,00:50:10,"47,50%",105,Rafael Rodrigo Klein,Fonte Nova,43421,1517916
+J0044,11/03/2026,5,Brasileirão Série A,Corinthians,Coritiba,0,2,-2,Derrota,73,27,"0,67","0,56",11,4,1,2,8,6,2,2,0,0,01:45:40,00:51:43,"48,94%",112,Paulo Cesar Zanovelli da Silva,Neo Quimica Arena,34759,"2455229,5"
+J0045,11/03/2026,5,Brasileirão Série A,Flamengo,Cruzeiro,2,0,2,Vitória,44,56,"1,24","0,57",15,13,7,4,4,7,2,2,0,0,01:44:22,00:55:45,"53,42%",95,Flavio Rodrigues de Souza,Maracana,47214,3107105
+J0046,12/03/2026,5,Brasileirão Série A,Remo,Fluminense,0,2,-2,Derrota,33,67,"0,85","2,22",10,15,3,7,6,4,2,1,0,0,01:40:11,00:57:11,"57,08%",84,Wilton Pereira Sampaio,Mangueirao,26528,1292410
+J0047,12/03/2026,5,Brasileirão Série A,Vasco,Palmeiras,2,1,1,Vitória,50,50,"1,5","0,71",17,8,6,3,9,5,2,2,0,0,01:41:11,00:56:54,"56,23%",90,Savio Pereira Sampaio,Sao Januario,17291,1187396
+J0048,12/03/2026,5,Brasileirão Série A,Sao Paulo,Chapecoense,2,0,2,Vitória,63,37,"1,53","0,57",18,7,7,1,11,6,0,1,0,0,01:42:58,00:50:02,"48,59%",110,Lucas Casagrande,Caninde,13493,542204
+J0049,12/03/2026,5,Brasileirão Série A,Gremio,Bragantino,1,1,0,Empate,39,61,"1,56","1,66",13,20,6,8,4,6,2,4,0,0,01:43:54,00:51:57,"50,00%",91,Davi de Oliveira Lacerda,Arena do Gremio,19236,"1058813,92"
+J0050,29/03/2026,5,Brasileirão Série A,Athletico Paranaense,Botafogo,4,1,3,Vitória,46,54,"1,34","0,81",11,12,8,3,1,8,2,3,0,0,01:40:13,00:46:58,"46,87%",104,Paulo Cesar Zanovelli da Silva,Arena da Baixada,21967,864995
+J0051,14/03/2026,6,Brasileirão Série A,Vitoria,Atletico Mineiro,2,0,2,Vitória,33,67,"0,47","1,17",9,12,4,3,4,10,2,3,0,0,01:46:16,00:53:11,"50,05%",113,Joao Vitor Gobi,Barradao,16421,398823
+J0052,14/03/2026,6,Brasileirão Série A,Botafogo,Flamengo,0,3,-3,Derrota,42,58,"0,75","1,38",7,18,1,6,2,4,3,2,1,0,01:47:38,00:58:19,"54,18%",83,Anderson Daronco,Nilton Santos,16176,628290
+J0053,15/03/2026,6,Brasileirão Série A,Santos,Corinthians,1,1,0,Empate,44,56,"1,03","0,46",11,10,3,4,4,6,5,3,1,0,01:44:20,00:43:14,"41,44%",105,Flavio Rodrigues de Souza,Vila Belmiro,15008,"1006278,4"
+J0054,15/03/2026,6,Brasileirão Série A,Internacional,Bahia,0,1,-1,Derrota,53,47,"1,65","0,85",14,7,2,1,7,1,3,2,0,0,01:42:05,00:49:04,"48,07%",120,Fernando Antonio Mendes de Salles Nascimento Filho,Beira Rio,17230,"839069,5"
+J0055,15/03/2026,6,Brasileirão Série A,Fluminense,Athletico Paranaense,3,2,1,Vitória,79,21,"2,11","0,54",24,4,10,2,7,1,2,3,0,1,01:48:45,00:48:47,"44,86%",82,Matheus Delgado Candançan,Maracana,24675,"1153024,5"
+J0056,15/03/2026,6,Brasileirão Série A,Coritiba,Remo,1,0,1,Vitória,42,58,"0,88","0,7",8,14,4,1,4,6,2,3,0,0,01:43:00,00:43:17,"42,02%",92,Rafael Rodrigo Klein,Couto Pereira,28300,917730
+J0057,15/03/2026,6,Brasileirão Série A,Palmeiras,Mirassol,1,0,1,Vitória,43,57,"0,52","0,65",11,12,4,2,2,4,1,3,0,0,01:44:12,00:55:55,"53,66%",99,Rodrigo Jose Pereira de Lima,Nubank Parque,35360,"2704567,87"
+J0058,15/03/2026,6,Brasileirão Série A,Bragantino,Sao Paulo,1,2,-1,Derrota,50,50,"0,61","0,8",13,4,3,3,6,4,4,4,0,0,01:46:04,00:44:57,"42,38%",107,Bruno Arleu de Araujo,Cicero de Souza Marques,5400,234525
+J0059,15/03/2026,6,Brasileirão Série A,Cruzeiro,Vasco,3,3,0,Empate,60,40,"1,12","1,37",20,15,6,7,5,4,2,3,0,1,01:46:25,00:51:48,"48,68%",94,Lucas Paulo Torezin,Mineirao,22352,855327
+J0060,16/03/2026,6,Brasileirão Série A,Chapecoense,Gremio,1,1,0,Empate,35,65,"1,15","0,72",11,13,1,4,4,5,3,3,0,0,01:44:58,00:57:35,"54,86%",91,Bruno Pereira Vasconcelos,Arena Conda,19307,1261120
+J0061,18/03/2026,7,Brasileirão Série A,Palmeiras,Botafogo,2,1,1,Vitória,52,48,"1,92","0,59",19,6,6,3,6,1,1,3,0,1,01:43:12,00:49:31,"47,98%",103,Rafael Rodrigo Klein,Nubank Parque,29450,2143279
+J0062,18/03/2026,7,Brasileirão Série A,Bahia,Bragantino,2,0,2,Vitória,57,43,"1,79","1,66",15,15,9,3,7,7,3,1,0,0,01:44:12,00:54:58,"52,75%",93,Ramon Abatti Abel,Fonte Nova,29732,"761774,5"
+J0063,18/03/2026,7,Brasileirão Série A,Athletico Paranaense,Cruzeiro,2,1,1,Vitória,48,52,"1,18","1,43",8,11,4,2,4,6,2,3,0,0,01:44:42,00:53:57,"51,53%",116,Rodrigo Jose Pereira de Lima,Arena da Baixada,20084,706895
+J0064,18/03/2026,7,Brasileirão Série A,Mirassol,Coritiba,0,1,-1,Derrota,69,31,"1,74","1,16",21,14,6,4,7,2,2,2,0,0,01:42:07,00:59:44,"58,50%",95,Bruno Arleu de Araujo,Maiao,4129,103620
+J0065,18/03/2026,7,Brasileirão Série A,Atletico Mineiro,Sao Paulo,1,0,1,Vitória,29,71,"1,08","0,53",13,12,4,3,4,1,1,1,0,0,01:41:53,00:51:22,"50,42%",105,Fernando Antonio Mendes de Salles Nascimento Filho,Arena MRV,36830,"1158908,91"
+J0066,18/03/2026,7,Brasileirão Série A,Vasco,Fluminense,3,2,1,Vitória,52,48,"0,84","0,75",16,14,6,5,5,5,2,0,0,0,01:43:53,00:48:37,"46,80%",91,Raphael Claus,Maracana,28940,"1743200,5"
+J0067,18/03/2026,7,Brasileirão Série A,Santos,Internacional,1,2,-1,Derrota,61,39,"1,17","1,24",11,17,2,6,3,8,4,3,0,0,01:44:09,00:51:41,"49,62%",93,Davi de Oliveira Lacerda,Vila Belmiro,10031,"631264,73"
+J0068,19/03/2026,7,Brasileirão Série A,Gremio,Vitoria,2,0,2,Vitória,43,57,"0,95","0,4",14,8,4,1,4,5,1,3,0,0,01:47:02,00:55:35,"51,93%",88,Alex Gomes Stefano,Arena do Gremio,19963,"1143108,28"
+J0069,19/03/2026,7,Brasileirão Série A,Flamengo,Remo,3,0,3,Vitória,65,35,"0,91","0,65",11,7,3,1,7,2,2,2,0,0,01:39:53,01:01:29,"61,56%",83,Paulo Cesar Zanovelli da Silva,Maracana,62075,3649640
+J0070,19/03/2026,7,Brasileirão Série A,Chapecoense,Corinthians,0,0,0,Empate,36,64,"0,81","1,26",14,13,4,4,6,4,3,4,0,0,01:42:32,00:52:44,"51,43%",106,Wilton Pereira Sampaio,Arena Conda,18031,1394990
+J0071,21/03/2026,8,Brasileirão Série A,Bragantino,Botafogo,1,2,-1,Derrota,59,41,"1,85","1,18",18,8,6,3,11,6,2,3,0,0,01:46:45,00:47:44,"44,72%",107,Lucas Casagrande,Cicero de Souza Marques,4089,178250
+J0072,21/03/2026,8,Brasileirão Série A,Fluminense,Atletico Mineiro,1,0,1,Vitória,56,44,"0,71","1,77",14,14,4,5,3,2,5,5,0,0,01:39:52,00:53:25,"53,49%",95,Flavio Rodrigues de Souza,Maracana,22025,1047495
+J0073,21/03/2026,8,Brasileirão Série A,Sao Paulo,Palmeiras,0,1,-1,Derrota,63,37,"0,05","0,17",3,6,0,2,10,1,3,5,0,0,01:45:15,00:57:48,"54,92%",100,Anderson Daronco,Morumbi,54210,3254805
+J0074,22/03/2026,8,Brasileirão Série A,Vasco,Gremio,2,1,1,Vitória,37,63,"1,6","0,54",10,9,5,3,0,2,3,1,0,0,01:45:09,01:02:09,"59,11%",87,Davi de Oliveira Lacerda,Sao Januario,20650,1436156
+J0075,22/03/2026,8,Brasileirão Série A,Cruzeiro,Santos,0,0,0,Empate,60,40,"1,22","0,12",8,5,3,1,6,0,2,4,0,0,01:43:00,00:53:21,"51,80%",116,Ramon Abatti Abel,Mineirao,43252,"2747015,5"
+J0076,22/03/2026,8,Brasileirão Série A,Athletico Paranaense,Coritiba,2,0,2,Vitória,53,47,"1,08","0,14",6,4,4,1,7,4,0,2,0,1,01:42:00,00:45:20,"44,44%",85,Raphael Claus,Arena da Baixada,31376,1927660
+J0077,22/03/2026,8,Brasileirão Série A,Remo,Bahia,4,1,3,Vitória,38,62,"1,56","1,56",16,11,10,3,5,9,3,1,0,0,01:47:54,00:49:00,"45,41%",104,Joao Vitor Gobi,Mangueirao,22447,758510
+J0078,22/03/2026,8,Brasileirão Série A,Vitoria,Mirassol,1,0,1,Vitória,40,60,"0,63","0,84",13,14,6,3,4,5,3,3,0,0,01:48:10,00:53:06,"49,09%",105,Wagner do Nascimento Magalhaes,Barradao,17837,402733
+J0079,22/03/2026,8,Brasileirão Série A,Internacional,Chapecoense,2,0,2,Vitória,48,52,"3,69","0,46",14,10,7,0,4,4,2,3,0,1,01:40:10,00:55:28,"55,37%",95,Bruno Arleu de Araujo,Beira Rio,17428,"834258,5"
+J0080,22/03/2026,8,Brasileirão Série A,Corinthians,Flamengo,1,1,0,Empate,54,46,"1,62","0,35",13,10,2,2,6,2,2,3,0,1,01:47:00,00:49:03,"45,84%",101,Rodrigo Jose Pereira de Lima,Neo Quimica Arena,41428,3260285
+J0081,01/04/2026,9,Brasileirão Série A,Botafogo,Mirassol,3,2,1,Vitória,35,65,"2,66","1,08",11,19,5,4,2,8,3,3,0,0,01:44:52,00:55:12,"52,64%",94,Wilton Pereira Sampaio,Nilton Santos,6781,178360
+J0082,01/04/2026,9,Brasileirão Série A,Internacional,Sao Paulo,1,1,0,Empate,34,66,"0,92","0,96",6,15,4,3,2,11,1,1,0,0,01:40:15,00:57:11,"57,04%",93,Lucas Casagrande,Beira Rio,15087,730553
+J0083,01/04/2026,9,Brasileirão Série A,Cruzeiro,Vitoria,3,0,3,Vitória,59,41,"1,94","0,12",11,4,6,1,5,6,1,3,0,0,01:42:55,00:56:57,"55,34%",87,Yuri Elino Ferreira da Cruz,Mineirao,23907,"1261518,5"
+J0084,01/04/2026,9,Brasileirão Série A,Bahia,Athletico Paranaense,3,0,3,Vitória,52,48,1,"0,58",7,12,5,4,3,1,2,2,0,0,01:40:22,00:57:08,"56,92%",93,Jonathan Benkenstein Pinheiro,Fonte Nova,29213,733554
+J0085,01/04/2026,9,Brasileirão Série A,Coritiba,Vasco,1,1,0,Empate,65,35,"1,58","0,51",18,11,4,2,3,4,2,1,0,0,01:42:23,00:58:00,"56,65%",85,Ramon Abatti Abel,Couto Pereira,27113,1484749
+J0086,01/04/2026,9,Brasileirão Série A,Fluminense,Corinthians,3,1,2,Vitória,61,39,"2,14","0,56",20,12,10,4,8,10,1,4,0,1,01:42:08,00:53:07,"52,01%",89,Davi de Oliveira Lacerda,Maracana,24701,1202607
+J0087,02/04/2026,9,Brasileirão Série A,Santos,Remo,2,0,2,Vitória,58,42,"1,33","0,39",7,11,3,4,7,4,4,2,0,0,01:38:33,00:53:50,"54,63%",104,Savio Pereira Sampaio,Vila Belmiro,12242,"850094,99"
+J0088,02/04/2026,9,Brasileirão Série A,Chapecoense,Atletico Mineiro,0,4,-4,Derrota,45,55,"2,09","1,74",19,20,4,8,7,3,1,0,0,0,01:40:40,00:54:04,"53,71%",118,Joao Vitor Gobi,Arena Conda,10614,446920
+J0089,02/04/2026,9,Brasileirão Série A,Palmeiras,Gremio,2,1,1,Vitória,60,40,"0,64","0,54",16,10,4,5,8,2,0,3,0,0,01:37:27,00:56:04,"57,53%",94,Bruno Arleu de Araujo,Arena Barueri,13572,"475972,5"
+J0090,02/04/2026,9,Brasileirão Série A,Bragantino,Flamengo,3,0,3,Vitória,56,44,"1,72","0,27",18,7,6,1,7,5,4,1,0,1,01:37:44,00:53:35,"54,83%",94,Fernando Antonio Mendes de Salles Nascimento Filho,Cicero de Souza Marques,5854,379005
+J0091,04/04/2026,10,Brasileirão Série A,Sao Paulo,Cruzeiro,4,1,3,Vitória,36,64,"2,01","1,52",11,14,5,7,6,4,2,0,0,0,01:46:05,00:51:25,"48,47%",107,Rodrigo Jose Pereira de Lima,Morumbi,36650,2022929
+J0092,04/04/2026,10,Brasileirão Série A,Coritiba,Fluminense,1,1,0,Empate,33,67,"0,68","1,37",10,15,4,4,3,10,1,0,0,0,01:39:02,00:48:52,"49,34%",87,Rafael Rodrigo Klein,Couto Pereira,24585,1037726
+J0093,04/04/2026,10,Brasileirão Série A,Vasco,Botafogo,1,2,-1,Derrota,63,37,"2,41","1,19",17,18,5,9,3,2,2,4,0,0,01:42:04,00:57:01,"55,86%",90,Wagner do Nascimento Magalhaes,Sao Januario,20072,1385294
+J0094,05/04/2026,10,Brasileirão Série A,Chapecoense,Vitoria,1,1,0,Empate,58,42,"2,15","1,45",25,15,6,9,9,1,2,3,0,1,01:49:33,00:47:11,"43,07%",103,Jonathan Benkenstein Pinheiro,Arena Conda,9484,383020
+J0095,05/04/2026,10,Brasileirão Série A,Atletico Mineiro,Athletico Paranaense,2,1,1,Vitória,49,51,"1,29","0,43",15,11,5,3,2,8,0,1,0,0,01:36:00,00:59:13,"61,68%",94,Matheus Delgado Candançan,Arena MRV,29356,"1337799,72"
+J0096,05/04/2026,10,Brasileirão Série A,Flamengo,Santos,3,1,2,Vitória,63,37,"2,29","0,77",19,17,4,2,2,7,0,2,0,0,01:45:55,00:58:58,"55,67%",82,Anderson Daronco,Maracana,68615,"5896367,5"
+J0097,05/04/2026,10,Brasileirão Série A,Bahia,Palmeiras,1,2,-1,Derrota,59,41,"1,21","0,29",19,8,6,5,7,5,2,4,0,0,01:41:18,00:54:38,"53,93%",99,Lucas Casagrande,Fonte Nova,41387,"1794354,5"
+J0098,05/04/2026,10,Brasileirão Série A,Corinthians,Internacional,0,1,-1,Derrota,65,35,"1,35","0,37",11,8,2,3,7,4,2,3,0,0,01:44:53,00:47:39,"45,43%",124,Felipe Fernandes de Lima,Neo Quimica Arena,32213,2171746
+J0099,05/04/2026,10,Brasileirão Série A,Mirassol,Bragantino,0,1,-1,Derrota,54,46,"0,68","1,91",15,16,2,5,12,6,2,3,0,0,01:41:00,00:48:20,"47,85%",111,Flavio Rodrigues de Souza,Maiao,3597,83980
+J0100,05/04/2026,10,Brasileirão Série A,Gremio,Remo,0,0,0,Empate,63,37,"0,84","2,09",20,11,3,4,8,3,2,3,0,1,01:41:55,00:55:59,"54,93%",101,Edina Alves Batista,Arena do Gremio,23251,"1291056,35"
+J0101,11/04/2026,11,Brasileirão Série A,Vitoria,Sao Paulo,2,0,2,Vitória,41,59,"1,35","0,67",15,16,6,5,1,6,2,3,0,1,01:39:55,00:54:56,"54,98%",86,Anderson Daronco,Barradao,17891,539406
+J0102,11/04/2026,11,Brasileirão Série A,Remo,Vasco,1,1,0,Empate,43,57,"0,71","1,33",12,19,2,3,3,6,0,2,0,0,01:39:10,00:51:10,"51,60%",104,Rodrigo Jose Pereira de Lima,Mangueirao,35305,2635940
+J0103,11/04/2026,11,Brasileirão Série A,Mirassol,Bahia,1,2,-1,Derrota,42,58,"1,46","1,78",16,14,6,8,8,4,5,1,1,0,01:54:22,00:54:57,"48,05%",104,Paulo Cesar Zanovelli da Silva,Maiao,4276,113080
+J0104,11/04/2026,11,Brasileirão Série A,Santos,Atletico Mineiro,1,0,1,Vitória,45,55,"1,28","0,78",18,11,2,3,5,7,3,1,0,0,01:42:35,00:55:34,"54,17%",104,Rafael Rodrigo Klein,Vila Belmiro,12175,"938762,97"
+J0105,11/04/2026,11,Brasileirão Série A,Internacional,Gremio,0,0,0,Empate,54,46,"0,94","0,42",11,4,3,1,8,2,4,3,0,1,01:39:30,00:44:59,"45,21%",115,Bruno Arleu de Araujo,Beira Rio,40582,2319164
+J0106,12/04/2026,11,Brasileirão Série A,Athletico Paranaense,Chapecoense,2,0,2,Vitória,58,42,"1,31","0,17",14,8,6,1,5,0,2,5,0,0,01:40:15,00:48:37,"48,50%",109,Andre Luiz Skettino Policarpo Bento,Arena da Baixada,24146,906480
+J0107,12/04/2026,11,Brasileirão Série A,Botafogo,Coritiba,2,2,0,Empate,61,39,"2,46","1,32",21,14,8,5,7,4,2,4,0,0,01:41:44,00:56:47,"55,82%",103,Davi de Oliveira Lacerda,Nilton Santos,14695,389600
+J0108,12/04/2026,11,Brasileirão Série A,Fluminense,Flamengo,1,2,-1,Derrota,60,40,"1,26","2,81",19,17,6,9,8,2,3,3,0,1,01:40:49,01:00:32,"60,04%",88,Raphael Claus,Maracana,44833,"3554437,5"
+J0109,12/04/2026,11,Brasileirão Série A,Corinthians,Palmeiras,0,0,0,Empate,32,68,"0,55","0,94",6,16,4,4,2,7,2,1,2,0,01:41:00,00:46:01,"45,56%",105,Flavio Rodrigues de Souza,Neo Quimica Arena,46263,"3569127,5"
+J0110,12/04/2026,11,Brasileirão Série A,Cruzeiro,Bragantino,2,1,1,Vitória,49,51,"2,03","0,53",16,16,7,4,2,7,0,2,0,0,01:40:34,00:46:19,"46,06%",118,Ramon Abatti Abel,Mineirao,38674,1425216
+J0111,18/04/2026,12,Brasileirão Série A,Vasco,Sao Paulo,2,1,1,Vitória,62,38,"2,18","2,39",20,10,5,4,6,5,1,2,0,0,01:42:31,00:50:55,"49,67%",106,Savio Pereira Sampaio,Sao Januario,20067,1468814
+J0112,18/04/2026,12,Brasileirão Série A,Chapecoense,Botafogo,1,4,-3,Derrota,49,51,"0,26","1,03",9,13,3,8,4,4,0,0,0,0,01:36:43,01:03:03,"65,19%",84,Matheus Delgado Candançan,Arena Conda,10184,447500
+J0113,18/04/2026,12,Brasileirão Série A,Vitoria,Corinthians,0,0,0,Empate,54,46,"0,65","0,18",13,7,1,0,4,2,1,2,0,0,01:39:50,00:51:36,"51,69%",99,Alex Gomes Stefano,Barradao,21709,728219
+J0114,18/04/2026,12,Brasileirão Série A,Cruzeiro,Gremio,2,0,2,Vitória,41,59,"1,84","0,52",18,9,6,1,4,1,4,3,0,0,01:41:02,00:52:32,"52,00%",96,Raphael Claus,Mineirao,28279,1093900
+J0115,19/04/2026,12,Brasileirão Série A,Internacional,Mirassol,1,2,-1,Derrota,72,28,"1,69","1,74",25,10,8,4,11,2,0,4,0,0,01:44:08,01:00:16,"57,87%",104,Davi de Oliveira Lacerda,Beira Rio,30601,"1683474,5"
+J0116,19/04/2026,12,Brasileirão Série A,Coritiba,Atletico Mineiro,2,0,2,Vitória,23,77,"1,01","1,29",2,23,2,7,2,8,2,1,1,1,01:38:09,00:54:15,"55,27%",95,Fernando Antonio Mendes de Salles Nascimento Filho,Couto Pereira,28305,1102670
+J0117,19/04/2026,12,Brasileirão Série A,Santos,Fluminense,2,3,-1,Derrota,47,53,"1,2","0,8",7,10,4,3,7,10,5,3,0,0,01:41:15,00:53:23,"52,72%",96,Wilton Pereira Sampaio,Vila Belmiro,14179,"1192798,58"
+J0118,19/04/2026,12,Brasileirão Série A,Palmeiras,Athletico Paranaense,1,0,1,Vitória,50,50,"0,33","0,42",10,9,2,3,9,3,3,4,1,0,01:42:13,00:51:51,"50,73%",104,Felipe Fernandes de Lima,Nubank Parque,39714,"3489280,07"
+J0119,19/04/2026,12,Brasileirão Série A,Bragantino,Remo,4,2,2,Vitória,51,49,"1,56","0,5",16,7,7,3,1,1,1,1,0,0,01:38:52,00:53:43,"54,33%",90,Jonathan Benkenstein Pinheiro,Cicero de Souza Marques,4163,120655
+J0120,19/04/2026,12,Brasileirão Série A,Flamengo,Bahia,2,0,2,Vitória,52,48,"2,18","0,63",20,13,8,5,6,1,2,0,0,0,01:34:39,01:04:27,"68,09%",74,Flavio Rodrigues de Souza,Maracana,64565,"4816852,5"
+J0121,25/04/2026,13,Brasileirão Série A,Remo,Cruzeiro,0,1,-1,Derrota,47,53,1,"0,2",14,6,1,6,4,1,1,3,0,0,01:40:02,00:52:34,"52,55%",114,Wilton Pereira Sampaio,Baenao,12993,708575
+J0122,25/04/2026,13,Brasileirão Série A,Bahia,Santos,2,2,0,Empate,64,36,"1,24","2,63",18,11,5,5,5,3,3,4,0,0,01:46:55,00:56:07,"52,49%",105,Ramon Abatti Abel,Fonte Nova,33894,1167095
+J0123,25/04/2026,13,Brasileirão Série A,Botafogo,Internacional,2,2,0,Empate,53,47,"1,4","0,45",16,8,7,4,3,5,2,3,0,0,01:38:30,00:45:49,"46,51%",113,Fernando Antonio Mendes de Salles Nascimento Filho,Mane Garrincha,16332,1936951
+J0124,25/04/2026,13,Brasileirão Série A,Sao Paulo,Mirassol,1,0,1,Vitória,53,47,"0,94","1,21",17,10,1,1,12,4,1,2,0,0,01:40:14,00:50:58,"50,85%",110,Raphael Claus,Brinco de Ouro da Princesa,15706,1087398
+J0125,26/04/2026,13,Brasileirão Série A,Gremio,Coritiba,1,0,1,Vitória,56,44,"1,09","0,69",22,15,6,4,5,2,3,2,0,2,01:49:43,00:52:56,"48,25%",94,Felipe Fernandes de Lima,Arena do Gremio,35164,"2013590,62"
+J0126,26/04/2026,13,Brasileirão Série A,Corinthians,Vasco,1,0,1,Vitória,40,60,"0,64","1,02",13,21,5,7,5,7,3,4,1,0,01:47:53,00:55:05,"51,06%",105,Davi de Oliveira Lacerda,Neo Quimica Arena,41977,"3245975,15"
+J0127,26/04/2026,13,Brasileirão Série A,Athletico Paranaense,Vitoria,3,1,2,Vitória,61,39,"3,63","0,72",23,7,11,2,4,4,0,4,0,0,01:44:05,00:42:30,"40,83%",99,Bruno Arleu de Araujo,Arena da Baixada,17428,545030
+J0128,26/04/2026,13,Brasileirão Série A,Bragantino,Palmeiras,0,1,-1,Derrota,61,39,"1,03","0,46",19,6,4,3,9,4,1,2,0,0,01:43:05,00:54:22,"52,74%",104,Joao Vitor Gobi,Cicero de Souza Marques,6166,323555
+J0129,26/04/2026,13,Brasileirão Série A,Atletico Mineiro,Flamengo,0,4,-4,Derrota,51,49,"1,37","2,78",18,9,6,6,8,1,1,2,0,0,01:37:17,00:58:34,"60,20%",84,Rafael Rodrigo Klein,Arena MRV,28148,"1555302,87"
+J0130,26/04/2026,13,Brasileirão Série A,Fluminense,Chapecoense,2,1,1,Vitória,71,29,"2,9","0,39",30,8,12,3,7,1,1,4,0,1,01:41:35,01:03:14,"62,25%",74,Savio Pereira Sampaio,Maracana,13885,578481
+J0131,02/05/2026,14,Brasileirão Série A,Botafogo,Remo,1,2,-1,Derrota,58,42,"1,37","1,94",16,18,5,9,9,6,2,2,0,0,01:42:13,00:51:56,"50,81%",103,Rodrigo Jose Pereira de Lima,Nilton Santos,22116,696020
+J0132,02/05/2026,14,Brasileirão Série A,Vitoria,Coritiba,4,1,3,Vitória,61,39,"2,08","0,6",11,5,7,1,2,4,3,1,0,1,01:34:13,00:53:37,"56,91%",70,Rafael Rodrigo Klein,Barradao,17848,435475
+J0133,02/05/2026,14,Brasileirão Série A,Palmeiras,Santos,1,1,0,Empate,54,46,"2,25","1,07",22,14,3,4,9,4,1,1,0,0,01:41:34,00:53:31,"52,69%",98,Raphael Claus,Nubank Parque,41282,"3997352,77"
+J0134,02/05/2026,14,Brasileirão Série A,Athletico Paranaense,Gremio,0,0,0,Empate,45,55,"0,83","1,02",11,8,5,0,7,3,2,2,1,1,01:43:19,00:54:47,"53,02%",90,Savio Pereira Sampaio,Arena da Baixada,25859,1540205
+J0135,02/05/2026,14,Brasileirão Série A,Cruzeiro,Atletico Mineiro,1,3,-2,Derrota,69,31,"1,15","1,52",14,6,2,4,5,1,4,7,2,1,01:43:56,00:47:25,"45,62%",100,Flavio Rodrigues de Souza,Mineirao,53921,"4014834,5"
+J0136,03/05/2026,14,Brasileirão Série A,Sao Paulo,Bahia,2,2,0,Empate,39,61,"1,88","2,65",18,19,8,8,14,10,4,3,0,0,01:42:11,00:55:20,"54,15%",96,Davi de Oliveira Lacerda,Cicero de Souza Marques,9390,569128
+J0137,03/05/2026,14,Brasileirão Série A,Flamengo,Vasco,2,2,0,Empate,49,51,"2,15","1,67",12,20,5,6,5,6,3,3,0,0,01:40:33,00:58:41,"58,36%",85,Wilton Pereira Sampaio,Maracana,61872,5261145
+J0138,03/05/2026,14,Brasileirão Série A,Chapecoense,Bragantino,1,2,-1,Derrota,55,45,"1,68","0,72",19,7,3,2,5,2,2,2,0,0,01:47:02,00:55:56,"52,26%",105,Paulo Cesar Zanovelli da Silva,Arena Conda,8065,322070
+J0139,03/05/2026,14,Brasileirão Série A,Internacional,Fluminense,2,0,2,Vitória,33,67,"2,37","1,05",18,11,9,6,3,3,4,3,0,0,01:41:01,00:57:08,"56,56%",101,Felipe Fernandes de Lima,Beira Rio,17092,"802072,5"
+J0140,03/05/2026,14,Brasileirão Série A,Mirassol,Corinthians,2,1,1,Vitória,39,61,"1,02","0,36",7,11,5,3,1,5,5,2,0,0,01:41:25,00:54:54,"54,13%",99,Matheus Delgado Candançan,Maiao,9943,842360
+J0141,09/05/2026,15,Brasileirão Série A,Coritiba,Internacional,2,2,0,Empate,36,64,"0,55","3,35",8,22,3,4,3,8,1,3,0,0,01:43:13,00:57:29,"55,69%",106,Wagner do Nascimento Magalhaes,Couto Pereira,15878,704275
+J0142,09/05/2026,15,Brasileirão Série A,Fluminense,Vitoria,2,2,0,Empate,58,42,"1,22","1,51",12,10,5,3,6,3,4,2,0,0,01:42:51,00:56:22,"54,80%",79,Braulio da Silva Machado,Maracana,17670,724548
+J0143,09/05/2026,15,Brasileirão Série A,Bahia,Cruzeiro,1,2,-1,Derrota,46,54,"1,2","2,17",8,20,3,7,6,8,3,4,0,0,01:44:28,00:51:16,"49,07%",107,Rodrigo Jose Pereira de Lima,Fonte Nova,30309,898702
+J0144,10/05/2026,15,Brasileirão Série A,Atletico Mineiro,Botafogo,1,1,0,Empate,43,57,"1,13","1,74",17,18,7,5,6,4,0,2,0,0,01:38:56,00:50:39,"51,20%",99,Ramon Abatti Abel,Arena MRV,33043,"1731166,89"
+J0145,10/05/2026,15,Brasileirão Série A,Remo,Botafogo,1,1,0,Empate,34,66,"0,95","1,32",15,18,4,5,5,17,1,2,1,0,01:42:14,00:48:47,"47,72%",95,Rafael Rodrigo Klein,Mangueirao,40629,3814360
+J0146,10/05/2026,15,Brasileirão Série A,Mirassol,Chapecoense,1,1,0,Empate,59,41,"1,48","0,46",23,11,4,4,8,1,1,5,0,0,01:44:24,00:56:09,"53,78%",121,Felipe Fernandes de Lima,Maiao,2343,65040
+J0147,10/05/2026,15,Brasileirão Série A,Santos,Bragantino,2,0,2,Vitória,53,47,"1,12","0,66",9,10,3,3,7,3,1,4,0,0,01:41:09,00:51:39,"51,06%",99,Alex Gomes Stefano,Vila Belmiro,6291,"375855,4"
+J0148,10/05/2026,15,Brasileirão Série A,Corinthians,Sao Paulo,3,2,1,Vitória,49,51,"1,49","1,12",15,7,6,4,7,7,4,4,0,0,01:51:45,00:48:18,"43,22%",109,Anderson Daronco,Neo Quimica Arena,37366,"2790050,58"
+J0149,10/05/2026,15,Brasileirão Série A,Gremio,Flamengo,0,1,-1,Derrota,32,68,"0,4","2,27",6,20,3,5,0,6,1,3,0,0,01:39:21,01:04:29,"64,91%",78,Davi de Oliveira Lacerda,Arena do Gremio,30617,"2169784,49"
+J0150,10/05/2026,15,Brasileirão Série A,Vasco,Athletico Paranaense,1,0,1,Vitória,53,47,"2,11","0,9",16,9,6,3,4,3,4,1,0,0,01:38:23,01:00:51,"61,85%",76,Raphael Claus,Sao Januario,13917,898312
+J0151,16/05/2026,16,Brasileirão Série A,Atletico Mineiro,Mirassol,3,1,2,Vitória,49,51,"2,23","0,79",14,7,5,3,5,6,0,1,0,0,01:37:23,00:50:20,"51,69%",108,Lucas Casagrande,Arena MRV,20027,"894904,35"
+J0152,16/05/2026,16,Brasileirão Série A,Internacional,Vasco,4,1,3,Vitória,40,60,"1,79","0,58",12,14,7,3,3,4,2,2,0,1,01:38:09,00:55:08,"56,17%",87,Ramon Abatti Abel,Beira Rio,21688,"1197101,5"
+J0153,16/05/2026,16,Brasileirão Série A,Fluminense,Sao Paulo,2,1,1,Vitória,50,50,"1,19","1,01",10,14,3,7,3,5,2,5,0,0,01:41:20,00:53:55,"53,21%",97,Wilton Pereira Sampaio,Maracana,28218,1233169
+J0154,16/05/2026,16,Brasileirão Série A,Palmeiras,Cruzeiro,1,1,0,Empate,47,53,"1,05","0,44",16,11,2,4,6,5,2,4,0,0,01:40:50,00:49:03,"48,64%",112,Savio Pereira Sampaio,Arena Barueri,27657,903506
+J0155,17/05/2026,16,Brasileirão Série A,Santos,Coritiba,0,3,-3,Derrota,63,37,"2,21","2,48",13,9,3,5,3,3,4,2,1,0,01:39:45,00:44:25,"44,53%",91,Paulo Cesar Zanovelli da Silva,Neo Quimica Arena,45662,3022470
+J0156,17/05/2026,16,Brasileirão Série A,Botafogo,Corinthians,3,1,2,Vitória,35,65,"0,95","0,82",13,19,5,1,3,2,6,1,0,0,01:43:55,00:51:52,"49,91%",93,Felipe Fernandes de Lima,Nilton Santos,17556,656210
+J0157,17/05/2026,16,Brasileirão Série A,Bahia,Gremio,1,1,0,Empate,59,41,"1,9","0,19",17,3,6,1,7,3,4,5,0,0,01:40:46,00:50:59,"50,60%",99,Fernando Antonio Mendes de Salles Nascimento Filho,Fonte Nova,26800,"771758,5"
+J0158,17/05/2026,16,Brasileirão Série A,Chapecoense,Remo,2,3,-1,Derrota,52,48,"2,37","1,13",18,11,8,4,3,9,2,1,0,0,01:39:00,00:54:45,"55,30%",103,Alex Gomes Stefano,Arena Conda,9202,373580
+J0159,17/05/2026,16,Brasileirão Série A,Bragantino,Vitoria,2,0,2,Vitória,49,51,"2,95","0,29",23,8,5,2,7,6,4,2,0,0,01:51:41,00:48:34,"43,49%",108,Wagner do Nascimento Magalhaes,Cicero de Souza Marques,1733,47280
+J0160,17/05/2026,16,Brasileirão Série A,Athletico Paranaense,Flamengo,1,1,0,Empate,36,64,"1,17","1,08",18,12,5,3,9,7,2,3,0,1,01:43:53,00:53:00,"51,02%",91,Rafael Rodrigo Klein,Arena da Baixada,33549,2625020
+J0161,23/05/2026,17,Brasileirão Série A,Vitoria,Internacional,2,0,2,Vitória,44,56,"0,84","1,84",7,20,3,2,4,6,2,3,0,1,01:43:04,00:49:09,"47,69%",110,Felipe Fernandes de Lima,Barradao,24802,585241
+J0162,23/05/2026,17,Brasileirão Série A,Sao Paulo,Botafogo,1,1,0,Empate,54,46,"1,7","0,95",14,14,4,6,4,3,4,4,0,0,01:39:03,00:44:11,"44,61%",112,Lucas Casagrande,Morumbi,25338,1411442
+J0163,23/05/2026,17,Brasileirão Série A,Mirassol,Fluminense,1,0,1,Vitória,33,67,"0,56","0,49",13,10,8,1,4,5,3,3,0,0,01:44:11,00:54:19,"52,14%",99,Savio Pereira Sampaio,Maiao,7085,180760
+J0164,23/05/2026,17,Brasileirão Série A,Gremio,Santos,3,2,1,Vitória,50,50,"1,63","1,28",14,13,5,3,8,5,1,3,0,1,01:40:23,00:53:36,"53,40%",88,Bruno Arleu de Araujo,Arena do Gremio,37113,"2437715,08"
+J0165,23/05/2026,17,Brasileirão Série A,Flamengo,Palmeiras,0,3,-3,Derrota,48,52,"1,12","0,9",22,12,3,6,8,4,6,6,1,0,01:44:03,01:00:41,"58,32%",93,Davi de Oliveira Lacerda,Maracana,71205,7748220
+J0166,24/05/2026,17,Brasileirão Série A,Remo,Athletico Paranaense,1,2,-1,Derrota,44,56,"0,36","1,92",3,16,2,9,3,10,1,4,1,0,01:51:45,00:55:04,"49,28%",97,Rodrigo Jose Pereira de Lima,Mangueirao,25290,1287520
+J0167,24/05/2026,17,Brasileirão Série A,Cruzeiro,Chapecoense,2,1,1,Vitória,66,34,"2,96","0,57",18,8,7,4,9,2,1,3,0,0,01:44:10,00:46:13,"44,37%",105,Flavio Rodrigues de Souza,Mineirao,44625,2301247
+J0168,24/05/2026,17,Brasileirão Série A,Corinthians,Atletico Mineiro,1,0,1,Vitória,58,42,"0,65","1,85",10,11,4,1,3,0,1,2,0,0,01:37:15,00:58:06,"59,74%",91,Rafael Rodrigo Klein,Neo Quimica Arena,42508,"3117460,07"
+J0169,24/05/2026,17,Brasileirão Série A,Vasco,Bragantino,0,3,-3,Derrota,60,40,"1,22","3,78",14,21,6,9,6,6,1,4,0,0,01:35:47,00:47:37,"49,71%",99,Fernando Antonio Mendes de Salles Nascimento Filho,Sao Januario,13805,883812
+J0170,25/05/2026,17,Brasileirão Série A,Coritiba,Bahia,3,2,1,Vitória,44,56,"1,07","1,25",13,14,7,1,3,6,0,3,0,0,01:44:16,00:48:47,"46,79%",102,Anderson Daronco,Couto Pereira,20588,647328
+J0171,30/05/2026,18,Brasileirão Série A,Athletico Paranaense,Mirassol,1,0,1,Vitória,50,50,"1,15","0,56",13,10,2,2,6,4,2,3,0,0,01:40:03,00:53:08,"53,11%",100,Fernando Antonio Mendes de Salles Nascimento Filho,Arena da Baixada,27523,1067260
+J0172,30/05/2026,18,Brasileirão Série A,Flamengo,Coritiba,3,0,3,Vitória,62,38,"1,46","0,83",21,10,9,2,6,4,3,0,0,1,01:39:13,01:00:16,"60,74%",72,Flavio Rodrigues de Souza,Maracana,51270,3457350
+J0173,30/05/2026,18,Brasileirão Série A,Bahia,Botafogo,2,1,1,Vitória,69,31,"2,43","1,05",24,13,9,6,10,4,4,5,0,1,01:48:44,00:54:38,"50,25%",111,Davi de Oliveira Lacerda,Fonte Nova,25140,"698096,3"
+J0174,30/05/2026,18,Brasileirão Série A,Gremio,Corinthians,1,3,-2,Derrota,41,59,"1,5","1,89",10,24,3,9,4,8,3,2,1,0,01:40:18,00:46:16,"46,13%",105,Lucas Paulo Torezin,Arena do Gremio,42089,"2611781,3"
+J0175,30/05/2026,18,Brasileirão Série A,Santos,Vitoria,3,1,2,Vitória,44,56,"0,62","0,98",5,22,4,9,1,5,3,4,1,0,01:42:08,00:51:07,"50,05%",102,Rafael Rodrigo Klein,Vila Belmiro,11172,"483217,5"
+J0176,31/05/2026,18,Brasileirão Série A,Bragantino,Internacional,3,1,2,Vitória,52,48,"1,88","0,88",18,8,7,2,6,1,2,4,0,0,01:45:03,00:49:25,"47,04%",102,Alex Gomes Stefano,Cicero de Souza Marques,5474,179195
+J0177,31/05/2026,18,Brasileirão Série A,Vasco,Atletico Mineiro,0,1,-1,Derrota,60,40,"1,29","0,54",26,10,8,4,3,4,1,1,0,0,01:38:18,00:55:19,"56,27%",96,Anderson Daronco,Sao Januario,20133,782797
+J0178,31/05/2026,18,Brasileirão Série A,Palmeiras,Chapecoense,1,0,1,Vitória,48,52,"0,77","1,21",13,15,4,3,3,2,1,1,1,0,01:52:42,01:06:28,"58,98%",79,Felipe Fernandes de Lima,Nubank Parque,36543,"2981296,76"
+J0179,31/05/2026,18,Brasileirão Série A,Remo,Sao Paulo,1,0,1,Vitória,39,61,"0,79","1,09",9,9,2,4,6,7,1,2,0,0,01:40:40,00:52:53,"52,53%",91,Jonathan Benkenstein Pinheiro,Mangueirao,25649,1939000
+J0180,31/05/2026,18,Brasileirão Série A,Cruzeiro,Fluminense,1,1,0,Empate,61,39,"1,11","0,77",19,10,3,5,5,4,2,2,0,0,01:43:52,00:58:28,"56,29%",99,Lucas Casagrande,Mineirao,29662,1302508
+J0181,16/07/2026,19,Brasileirão Série A,Vitoria,Vasco,1,0,1,Vitória,49,51,"0,57","0,63",14,13,5,3,3,2,0,0,0,0,01:38:30,00:51:42,"52,49%",97,Matheus Delgado Candançan,Barradao,19963,517486
+J0182,16/07/2026,19,Brasileirão Série A,Botafogo,Santos,2,1,1,Vitória,48,52,"2,97","2,63",17,22,6,9,5,6,4,2,0,0,01:40:14,00:52:53,"52,76%",103,Rodrigo Jose Pereira de Lima,Nilton Santos,15585,457870
+J0183,17/07/2026,19,Brasileirão Série A,Mirassol,Gremio,2,1,1,Vitória,45,55,"1,43","0,68",14,9,3,4,5,4,1,3,0,0,01:40:16,00:55:55,"55,77%",105,Bruno Arleu de Araujo,Maiao,4593,128000
+J0184,17/07/2026,19,Brasileirão Série A,Fluminense,Bragantino,1,1,0,Empate,67,33,"1,71","0,89",24,6,4,2,11,4,2,4,1,2,01:51:31,00:59:27,"53,31%",97,Davi de Oliveira Lacerda,Maracana,22389,"954807,5"
+J0185,21/07/2026,19,Brasileirão Série A,Atletico Mineiro,Bahia,1,1,0,Empate,50,50,"1,23","1,13",16,21,4,4,6,4,0,2,0,0,01:38:03,00:53:59,"55,06%",108,Braulio da Silva Machado,Arena MRV,31018,"1579191,09"
+J0186,22/07/2026,19,Brasileirão Série A,Coritiba,Palmeiras,1,3,-2,Derrota,52,48,"0,71","0,9",17,14,6,6,8,4,1,3,0,0,01:40:31,00:53:50,"53,56%",101,Anderson Daronco,Couto Pereira,27130,1734045
+J0187,22/07/2026,19,Brasileirão Série A,Chapecoense,Flamengo,0,4,-4,Derrota,37,63,"0,94","1,32",13,10,3,6,5,3,1,0,0,0,01:36:00,01:02:36,"65,21%",93,Rafael Rodrigo Klein,Arena Conda,13769,1605755
+J0188,22/07/2026,19,Brasileirão Série A,Internacional,Cruzeiro,1,2,-1,Derrota,47,53,"2,14","1,67",21,13,3,6,5,7,1,6,1,0,01:42:18,00:48:00,"46,92%",111,Flavio Rodrigues de Souza,Beira Rio,12657,"617242,5"
+J0189,22/07/2026,19,Brasileirão Série A,Sao Paulo,Athletico Paranaense,1,2,-1,Derrota,70,30,"0,9","2,05",18,11,3,3,7,3,0,1,0,0,01:38:03,00:57:16,"58,41%",94,Alex Gomes Stefano,Cicero de Souza Marques,6487,344992
+J0190,23/07/2026,19,Brasileirão Série A,Corinthians,Remo,3,0,3,Vitória,56,44,"1,66","0,18",15,3,7,0,3,4,1,1,0,0,01:36:49,00:55:30,"57,32%",98,Lucas Casagrande,Neo Quimica Arena,43623,"3104834,37"
+J0191,25/07/2026,20,Brasileirão Série A,Santos,Chapecoense,2,2,0,Empate,64,36,"1,83","0,97",21,5,7,3,12,1,3,4,0,0,01:39:55,00:58:00,"58,05%",94,Fernando Antonio Mendes de Salles Nascimento Filho,Vila Belmiro,12121,791945
+J0192,25/07/2026,20,Brasileirão Série A,Athletico Paranaense,Internacional,2,0,2,Vitória,46,54,"2,8","1,34",14,13,3,3,3,7,0,0,0,0,01:36:59,00:49:59,"51,54%",107,Rodrigo Jose Pereira de Lima,Arena da Baixada,27034,1324695
+J0193,25/07/2026,20,Brasileirão Série A,Vasco,Mirassol,1,1,0,Empate,58,42,"1,73","1,21",20,10,4,3,9,5,1,1,0,0,01:39:12,01:00:15,"60,74%",107,Rafael Rodrigo Klein,Sao Januario,10649,683218
+J0194,26/07/2026,20,Brasileirão Série A,Cruzeiro,Botafogo,0,1,-1,Derrota,62,38,"1,5","0,46",16,8,6,4,9,1,4,5,0,0,01:44:05,00:50:43,"48,73%",115,Davi de Oliveira Lacerda,Mineirao,39294,"2140430,5"
+J0195,26/07/2026,20,Brasileirão Série A,Bahia,Corinthians,1,1,0,Empate,60,40,"0,47","0,17",13,5,2,2,7,2,2,5,0,0,01:45:50,00:54:01,"51,04%",105,Ramon Abatti Abel,Fonte Nova,44255,"2005327,5"
+J0196,26/07/2026,20,Brasileirão Série A,Flamengo,Sao Paulo,1,1,0,Empate,54,46,"2,01","0,5",18,4,6,1,5,2,1,3,0,0,01:44:34,00:54:40,"52,28%",120,Anderson Daronco,Maracana,70791,6007010
+J0197,26/07/2026,20,Brasileirão Série A,Bragantino,Coritiba,0,0,0,Empate,56,44,"0,86","0,4",20,5,3,3,8,1,4,2,0,0,01:39:58,00:52:05,"52,10%",101,Felipe Fernandes de Lima,Cicero de Souza Marques,2801,68850
+J0198,26/07/2026,20,Brasileirão Série A,Gremio,Fluminense,1,1,0,Empate,51,49,"1,28","1,07",12,7,5,3,9,2,2,4,0,0,01:41:02,00:56:30,"55,92%",77,Edina Alves Batista,Arena do Gremio,23728,"1312277,02"
+J0199,26/07/2026,20,Brasileirão Série A,Palmeiras,Atletico Mineiro,1,2,-1,Derrota,69,31,"1,7","1,93",21,9,6,4,10,5,0,3,0,0,01:38:58,01:02:09,"62,80%",98,Bruno Arleu de Araujo,Nubank Parque,30304,"2685569,26"
+J0200,26/07/2026,20,Brasileirão Série A,Remo,Vitoria,2,0,2,Vitória,35,65,"0,73","1,31",15,14,9,6,4,9,3,1,0,0,01:38:02,00:55:19,"56,43%",108,Flavio Rodrigues de Souza,Mangueirao,13541,514230
+J0201,29/07/2026,21,Brasileirão Série A,Internacional,Flamengo,1,1,0,Empate,27,73,"1,24","1,34",16,14,5,5,2,3,1,3,0,0,01:42:14,00:59:18,"58,00%",89,Matheus Delgado Candançan,Beira Rio,18731,981877
+J0202,29/07/2026,21,Brasileirão Série A,Mirassol,Remo,2,1,1,Vitória,54,46,"1,35","0,9",8,13,4,2,6,3,2,2,0,0,01:38:02,00:57:29,"58,64%",115,Lucas Paulo Torezin,Maiao,4519,120900
+J0203,29/07/2026,21,Brasileirão Série A,Vitoria,Palmeiras,0,4,-4,Derrota,32,68,"0,48","1,39",10,16,3,5,6,1,3,2,2,0,01:40:38,00:47:19,"47,02%",75,Alex Gomes Stefano,Barradao,14660,416546
+J0204,29/07/2026,21,Brasileirão Série A,Fluminense,Bahia,0,0,0,Empate,59,41,"2,23","0,34",25,10,11,0,8,1,1,1,0,0,01:38:40,00:56:52,"57,64%",88,Raphael Claus,Maracana,12351,523539
+J0205,30/07/2026,21,Brasileirão Série A,Corinthians,Athletico Paranaense,0,0,0,Empate,52,48,"1,34","0,58",7,4,4,1,6,2,3,4,0,0,01:42:47,00:49:12,"47,87%",102,Paulo Cesar Zanovelli da Silva,Neo Quimica Arena,38963,"2606640,01"
+J0206,30/07/2026,21,Brasileirão Série A,Coritiba,Cruzeiro,0,1,-1,Derrota,50,50,"1,25","2,24",19,20,2,4,4,2,1,1,0,0,01:38:51,00:55:50,"56,48%",98,Wagner do Nascimento Magalhaes,Couto Pereira,18014,597142
+J0207,16/09/2026,21,Brasileirão Série A,Botafogo,Gremio,,,,,,,,,,,,,,,,,,,,,,,x,x,,
+J0208,,21,Brasileirão Série A,Sao Paulo,Santos,,,,,,,,,,,,,,,,,,,,,,,x,x,,
+J0209,,21,Brasileirão Série A,Chapecoense,Vasco,,,,,,,,,,,,,,,,,,,,,,,x,x,,
+J0210,,21,Brasileirão Série A,Atletico Mineiro,Bragantino,,,,,,,,,,,,,,,,,,,,,,,x,x,,
+J0211,08/08/2026,22,Brasileirão Série A,Gremio,Sao Paulo,2,1,1,Vitória,48,52,"1,45","1,94",12,19,5,4,7,7,4,3,0,0,01:41:00,00:56:08,"55,58%",89,Andre Luiz Skettino Policarpo Bento,Arena do Gremio,34525,"1871545,96"
+J0212,08/08/2026,22,Brasileirão Série A,Remo,Atletico Mineiro,2,2,0,Empate,42,58,"0,7","1,12",12,10,4,2,5,2,2,2,0,0,01:38:04,00:59:50,"61,01%",96,Ramon Abatti Abel,Mangueirao,15235,658920
+J0213,08/08/2026,22,Brasileirão Série A,Coritiba,Chapecoense,2,1,1,Vitória,36,64,"1,35","0,5",15,12,4,3,5,6,1,1,0,0,01:44:03,00:51:27,"49,45%",102,Joao Vitor Gobi,Couto Pereira,17092,538802
+J0214,08/08/2026,22,Brasileirão Série A,Botafogo,Fluminense,1,1,0,Empate,41,59,"1,39",1,22,14,7,4,7,7,4,3,1,0,01:42:11,00:53:33,"52,41%",105,Bruno Arleu de Araujo,Nilton Santos,23994,840195
+J0215,09/08/2026,22,Brasileirão Série A,Cruzeiro,Mirassol,3,1,2,Vitória,50,50,"0,9","1,55",11,13,3,4,4,1,3,2,0,0,01:43:53,00:49:28,"47,62%",108,Lucas Casagrande,Mineirao,57851,2321090
+J0216,09/08/2026,22,Brasileirão Série A,Palmeiras,Internacional,0,0,0,Empate,63,37,"1,09","0,33",22,9,3,2,5,2,1,3,0,0,01:42:03,00:58:51,"57,67%",103,Davi de Oliveira Lacerda,Nubank Parque,38778,"3224431,34"
+J0217,09/08/2026,22,Brasileirão Série A,Bahia,Vasco,0,0,0,Empate,52,48,"0,68","0,64",11,14,2,3,4,6,1,2,0,0,01:41:20,00:51:15,"50,58%",107,Rodrigo Jose Pereira de Lima,Fonte Nova,39834,1875017
+J0218,09/08/2026,22,Brasileirão Série A,Bragantino,Corinthians,0,2,-2,Derrota,48,52,"0,49","1,32",10,9,2,4,3,2,1,3,0,0,01:37:12,00:50:31,"51,97%",109,Raphael Claus,Cicero de Souza Marques,6808,326885
+J0219,09/08/2026,22,Brasileirão Série A,Santos,Athletico Paranaense,0,2,-2,Derrota,62,38,"1,64","1,16",22,8,2,4,10,2,1,1,0,0,01:38:11,00:58:21,"59,43%",85,Rafael Rodrigo Klein,Vila Belmiro,7026,"357468,75"
+J0220,09/08/2026,22,Brasileirão Série A,Flamengo,Vitoria,2,0,2,Vitória,63,37,"1,14","0,18",20,7,6,1,8,1,1,1,0,0,01:38:01,01:03:52,"65,16%",82,Wilton Pereira Sampaio,Maracana,58226,4684900
+J0221,15/08/2026,23,Brasileirão Série A,Fluminense,Palmeiras,3,2,1,Vitória,60,40,"2,18","1,1",17,15,6,6,5,5,4,3,0,0,01:40:29,00:52:12,"51,95%",91,Anderson Daronco,Maracana,20265,"1021559,5"
+J0222,15/08/2026,23,Brasileirão Série A,Athletico Paranaense,Bragantino,1,1,0,Empate,50,50,"2,12","1,19",20,16,7,5,8,5,0,1,0,0,01:37:04,01:00:18,"62,12%",102,Alex Gomes Stefano,Arena da Baixada,30473,1242250
+J0223,15/08/2026,23,Brasileirão Série A,Sao Paulo,Coritiba,1,1,0,Empate,66,34,"1,12","0,41",19,8,6,1,6,3,2,1,0,0,01:37:49,00:58:30,"59,81%",116,Charly Wendy Straub Deretti,Morumbi,44491,2060995
+J0224,16/08/2026,23,Brasileirão Série A,Chapecoense,Bahia,3,3,0,Empate,34,66,"1,33","2,4",12,18,3,4,3,5,2,2,0,0,01:39:06,00:55:42,"56,21%",102,Daiane Muniz,Arena Conda,6087,248670
+J0225,16/08/2026,23,Brasileirão Série A,Vasco,Santos,0,3,-3,Derrota,57,43,"1,12","2,29",19,11,3,5,4,2,2,1,0,0,01:39:05,00:49:20,"49,79%",112,Lucas Casagrande,Sao Januario,20430,771718
+J0226,16/08/2026,23,Brasileirão Série A,Atletico Mineiro,Gremio,3,0,3,Vitória,51,49,"2,73","0,47",15,9,5,1,8,6,3,3,0,0,01:37:05,00:57:04,"58,78%",93,Bruno Arleu de Araujo,Arena MRV,30126,"1630895,15"
+J0227,16/08/2026,23,Brasileirão Série A,Vitoria,Botafogo,1,0,1,Vitória,46,54,"2,22","1,3",22,17,4,3,8,4,2,3,0,1,01:39:34,00:52:45,"52,98%",104,Paulo Cesar Zanovelli da Silva,Barradao,19917,525232
+J0228,16/08/2026,23,Brasileirão Série A,Mirassol,Flamengo,1,5,-4,Derrota,44,56,"1,27","2,78",16,15,5,8,4,3,3,0,0,0,01:34:30,00:55:43,"58,96%",91,Rafael Rodrigo Klein,Maiao,9914,729340
+J0229,16/08/2026,23,Brasileirão Série A,Corinthians,Cruzeiro,1,2,-1,Derrota,53,47,"1,45","1,27",20,15,6,6,3,8,1,4,0,0,01:39:23,00:56:57,"57,30%",115,Davi de Oliveira Lacerda,Neo Quimica Arena,37894,"2554978,62"
+J0230,17/08/2026,23,Brasileirão Série A,Internacional,Remo,1,1,0,Empate,39,61,"1,39","0,9",11,12,3,3,4,5,1,4,0,0,01:39:19,00:53:37,"53,99%",117,Edina Alves Batista,Beira Rio,31596,"890189,5"
+J0231,22/08/2026,24,Brasileirão Série A,Fluminense,Remo,2,1,1,Vitória,73,27,"1,49","0,38",19,7,8,1,11,2,1,1,0,0,01:38:00,00:59:38,"60,85%",88,Joao Vitor Gobi,Maracana,30215,"1525343,5"
+J0232,22/08/2026,24,Brasileirão Série A,Internacional,Atletico Mineiro,0,0,0,Empate,52,48,"1,18","1,06",23,11,3,5,6,5,5,3,0,0,01:43:46,00:54:32,"52,55%",111,Lucas Casagrande,Beira Rio,20771,"1042520,5"
+J0233,22/08/2026,24,Brasileirão Série A,Cruzeiro,Flamengo,2,1,1,Vitória,48,52,"1,23","1,63",24,14,6,3,3,3,3,1,0,0,01:37:59,01:04:37,"65,95%",88,Rodrigo Jose Pereira de Lima,Mineirao,34166,"2021735,5"
+J0234,23/08/2026,24,Brasileirão Série A,Palmeiras,Vasco,4,1,3,Vitória,57,43,"1,74","2,15",13,12,5,4,5,3,1,3,0,0,01:38:31,00:58:09,"59,03%",106,Braulio da Silva Machado,Nubank Parque,36382,"3328075,68"
+J0235,23/08/2026,24,Brasileirão Série A,Vitoria,Bahia,0,2,-2,Derrota,47,53,"0,52","4,32",14,28,2,9,7,7,4,3,0,0,01:41:24,00:49:46,"49,08%",96,Raphael Claus,Barradao,30370,668608
+J0236,23/08/2026,24,Brasileirão Série A,Bragantino,Gremio,1,0,1,Vitória,54,46,"2,86","0,48",27,14,4,1,8,5,2,3,0,0,01:41:15,01:00:55,"60,16%",99,Felipe Fernandes de Lima,Cicero de Souza Marques,4380,141570
+J0237,23/08/2026,24,Brasileirão Série A,Chapecoense,Sao Paulo,1,0,1,Vitória,23,77,"0,64","1,81",13,22,4,5,7,3,4,1,0,0,01:39:12,01:04:39,"65,17%",109,Rafael Rodrigo Klein,Arena Conda,12404,847590
+J0238,23/08/2026,24,Brasileirão Série A,Santos,Mirassol,1,1,0,Empate,64,36,"1,46","0,27",21,5,7,3,10,2,2,3,0,1,01:40:15,00:57:15,"57,11%",97,Edina Alves Batista,Vila Belmiro,14751,"528657,5"
+J0239,23/08/2026,24,Brasileirão Série A,Coritiba,Corinthians,2,1,1,Vitória,35,65,"0,41","0,68",12,16,3,3,4,14,2,2,0,0,01:43:58,00:56:31,"54,36%",113,Anderson Daronco,Couto Pereira,32743,"1964696,5"
+J0240,24/08/2026,24,Brasileirão Série A,Botafogo,Athletico Paranaense,2,3,-1,Derrota,55,45,"2,79","1,18",33,7,8,6,13,2,2,1,0,0,01:37:46,00:58:46,"60,11%",109,Andre Luiz Skettino Policarpo Bento,Nilton Santos,7086,178760
+J0241,29/08/2026,25,Brasileirão Série A,Atletico Mineiro,Vitoria,2,1,1,Vitória,61,39,"1,78","0,58",18,14,8,3,4,5,2,1,0,0,01:37:03,01:06:04,"68,07%",100,Edina Alves Batista,Arena MRV,23370,"1053572,4"
+J0242,29/08/2026,25,Brasileirão Série A,Sao Paulo,Bragantino,2,1,1,Vitória,38,62,"1,55","0,47",17,8,8,3,9,7,3,4,0,0,01:47:00,00:55:34,"51,93%",126,Anderson Daronco,Morumbi,34954,1296830
+J0243,29/08/2026,25,Brasileirão Série A,Vasco,Cruzeiro,3,1,2,Vitória,45,55,"3,24","0,64",22,11,9,6,11,3,2,1,0,0,01:41:33,00:59:29,"58,58%",105,Fernando Antonio Mendes de Salles Nascimento Filho,Sao Januario,19021,757036
+J0244,30/08/2026,25,Brasileirão Série A,Athletico Paranaense,Fluminense,3,3,0,Empate,47,53,"2,06","0,66",17,12,8,6,8,3,2,2,0,0,01:44:53,00:59:25,"56,65%",103,Felipe Fernandes de Lima,Arena da Baixada,35231,1719640
+J0245,30/08/2026,25,Brasileirão Série A,Flamengo,Botafogo,3,0,3,Vitória,63,37,"1,88","0,72",18,14,6,4,5,3,0,2,0,0,01:37:39,01:02:16,"63,77%",78,Alex Gomes Stefano,Maracana,95970,5770680
+J0246,30/08/2026,25,Brasileirão Série A,Corinthians,Santos,0,1,-1,Derrota,62,38,"1,06","1,4",18,8,2,4,8,1,4,3,0,0,01:41:46,00:59:38,"58,60%",110,Wilton Pereira Sampaio,Neo Quimica Arena,47099,"3284703,18"
+J0247,30/08/2026,25,Brasileirão Série A,Gremio,Chapecoense,3,1,2,Vitória,53,47,"0,77","2,46",12,32,5,9,5,7,3,2,0,0,01:37:16,01:07:38,"69,53%",83,Rodrigo Jose Pereira de Lima,Arena do Gremio,22249,"1192399,94"
+J0248,30/08/2026,25,Brasileirão Série A,Mirassol,Palmeiras,1,1,0,Empate,48,52,"0,95","1,54",11,14,5,3,3,4,2,2,0,1,01:44:57,01:01:03,"58,17%",100,Joao Vitor Gobi,Maiao,10599,787700
+J0249,30/08/2026,25,Brasileirão Série A,Bahia,Internacional,3,2,1,Vitória,57,43,"2,41","1,9",13,12,6,3,3,3,4,2,1,0,01:39:16,01:02:33,"63,01%",101,Paulo Cesar Zanovelli da Silva,Fonte Nova,31117,886645
+J0250,31/08/2026,25,Brasileirão Série A,Remo,Coritiba,2,3,-1,Derrota,61,39,"3,27","2,08",34,11,7,5,9,4,3,1,0,0,01:42:15,00:54:22,"53,17%",103,Daiane Muniz,Mangueirao,30791,834525
+J0251,05/09/2026,26,Brasileirão Série A,Bragantino,Bahia,2,3,-1,Derrota,51,49,"1,65","2,36",24,11,10,5,10,8,2,2,0,0,01:48:15,00:56:49,"52,49%",121,Maguielson Lima Barbosa,Cicero de Souza Marques,3031,96655
+J0252,05/09/2026,26,Brasileirão Série A,Sao Paulo,Atletico Mineiro,2,0,2,Vitória,52,48,"1,99","0,66",23,4,5,0,16,2,1,1,0,0,01:38:33,00:59:23,"60,26%",115,Braulio da Silva Machado,Morumbi,39068,1711850
+J0253,05/09/2026,26,Brasileirão Série A,Fluminense,Vasco,1,0,1,Vitória,45,55,"1,68","0,69",7,14,4,4,6,6,4,4,0,0,01:41:53,01:01:35,"60,44%",96,Davi de Oliveira Lacerda,Maracana,38750,2887101
+J0254,06/09/2026,26,Brasileirão Série A,Coritiba,Mirassol,1,2,-1,Derrota,47,53,"1,88","2,19",17,20,6,7,5,7,2,4,0,0,01:43:42,00:59:47,"57,65%",99,Andre Luiz Skettino Policarpo Bento,Couto Pereira,26100,804278
+J0255,06/09/2026,26,Brasileirão Série A,Remo,Flamengo,0,1,-1,Derrota,36,64,"0,44","2,1",7,21,1,5,7,9,2,2,1,0,01:37:50,01:03:36,"65,01%",90,Lucas Casagrande,Mangueirao,51567,6213600
+J0256,06/09/2026,26,Brasileirão Série A,Internacional,Santos,2,3,-1,Derrota,41,59,"1,31","1,36",15,5,6,3,7,2,4,4,1,0,01:44:06,01:01:49,"59,38%",107,Alex Gomes Stefano,Beira Rio,24441,"1115794,5"
+J0257,06/09/2026,26,Brasileirão Série A,Cruzeiro,Athletico Paranaense,3,1,2,Vitória,61,39,"3,07","1,31",19,17,6,7,7,2,2,2,0,0,01:44:47,00:57:49,"55,18%",91,Daiane Muniz,Mineirao,26320,1055965
+J0258,06/09/2026,26,Brasileirão Série A,Botafogo,Palmeiras,0,0,0,Empate,33,67,"1,22","1,11",15,17,4,5,5,9,3,3,0,1,01:39:40,00:59:07,"59,31%",107,Rodrigo Jose Pereira de Lima,Nilton Santos,16981,664790
+J0259,06/09/2026,26,Brasileirão Série A,Corinthians,Chapecoense,1,2,-1,Derrota,62,38,"2,12","0,95",16,7,6,5,5,2,0,4,0,0,01:41:10,01:04:25,"63,67%",92,Wagner do Nascimento Magalhaes,Neo Quimica Arena,44280,"3098747,62"
+J0260,07/09/2026,26,Brasileirão Série A,Vitoria,Gremio,1,0,1,Vitória,46,54,"1,67","0,45",20,11,6,5,6,1,2,5,0,0,01:40:27,00:57:49,"57,56%",100,Savio Pereira Sampaio,Barradao,8885,215031
+J0261,11/09/2026,27,Brasileirão Série A,Coritiba,Athletico Paranaense,3,3,0,Empate,61,39,"1,73","1,82",23,14,7,5,8,3,3,4,1,0,01:54:47,00:39:34,"34,47%",141,Wagner do Nascimento Magalhaes,Couto Pereira,,
+J0262,12/09/2026,27,Brasileirão Série A,Atletico Mineiro,Fluminense,3,1,2,Vitória,47,53,"2,07","0,84",15,10,7,2,5,2,1,2,0,0,01:38:50,00:58:41,"59,38%",100,Matheus Delgado Candançan,Arena MRV,20073,"1202952,09"
+J0263,12/09/2026,27,Brasileirão Série A,Gremio,Vasco,1,2,-1,Derrota,51,49,"0,87","1,65",14,17,4,5,3,5,3,3,0,0,01:38:05,01:01:26,"62,63%",110,Raphael Claus,Arena do Gremio,34023,"2032486,81"
+J0264,12/09/2026,27,Brasileirão Série A,Chapecoense,Internacional,1,2,-1,Derrota,63,37,"1,07","0,37",13,4,2,2,4,2,6,4,0,0,01:42:26,00:53:44,"52,46%",107,Flavio Rodrigues de Souza,Arena Conda,17152,1395250
+J0265,12/09/2026,27,Brasileirão Série A,Palmeiras,Sao Paulo,2,0,2,Vitória,57,43,"2,4","1,33",19,8,7,2,9,6,4,1,0,1,01:40:49,00:56:33,"56,09%",103,Rafael Rodrigo Klein,Nubank Parque,29866,"3034285,16"
+J0266,12/09/2026,27,Brasileirão Série A,Botafogo,Bragantino,1,1,0,Empate,62,38,"1,79","1,09",23,14,6,8,5,4,3,2,0,1,01:42:17,00:48:35,"47,50%",101,Fernando Antonio Mendes de Salles Nascimento Filho,Nilton Santos,13878,428790
+J0267,12/09/2026,27,Brasileirão Série A,Santos,Cruzeiro,2,1,1,Vitória,53,47,"2,35","1,55",32,9,10,4,13,3,3,2,0,0,01:40:12,01:00:48,"60,68%",106,Bruno Arleu de Araujo,Vila Belmiro,13877,532475
+J0268,13/09/2026,27,Brasileirão Série A,Mirassol,Vitoria,2,2,0,Empate,76,24,"1,46","1,64",27,8,6,6,12,5,5,5,0,0,01:47:43,00:52:37,"48,85%",124,Ramon Abatti Abel,Maiao,4393,111020
+J0269,13/09/2026,27,Brasileirão Série A,Flamengo,Corinthians,2,1,1,Vitória,64,36,"2,62","0,3",32,3,10,1,20,0,4,3,0,0,01:40:13,01:04:22,"64,23%",109,Wilton Pereira Sampaio,Maracana,70112,6858100
+J0270,14/09/2026,27,Brasileirão Série A,Bahia,Remo,,,,,,,,,,,,,,,,,,,,,,,Rodrigo Jose Pereira de Lima,Fonte Nova,,
+J0271,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0272,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0273,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0274,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0275,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0276,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0277,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0278,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0279,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0280,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0281,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0282,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0283,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0284,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0285,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0286,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0287,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0288,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0289,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0290,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0291,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+J0292,,,Brasileirão Série A,,,,,,,,,,,,,,,,,,,,,,,,,,,,

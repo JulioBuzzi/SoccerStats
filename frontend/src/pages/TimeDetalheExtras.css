@@ -1,0 +1,46 @@
+/* Seções novas da página do time: "Contra quem" e "Com cada árbitro" */
+
+.time-grupos-largos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr));
+    gap: 16px;
+}
+
+.time-card-nota {
+    font-size: 13px;
+    color: var(--texto-suave);
+    margin: -6px 0 10px;
+}
+
+.time-tabela-caixa {
+    overflow-x: auto;
+}
+
+/* lista de árbitros pode ser grande: rola dentro do card */
+.time-tabela-rolagem {
+    max-height: 340px;
+    overflow-y: auto;
+}
+
+.time-tabela-rolagem thead th {
+    position: sticky;
+    top: 0;
+    background: white;
+}
+
+.time-tabela td a {
+    color: var(--texto);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.time-tabela td a:hover {
+    color: var(--verde);
+    text-decoration: underline;
+}
+
+@media (max-width: 420px) {
+    .time-grupos-largos {
+        grid-template-columns: 1fr;
+    }
+}

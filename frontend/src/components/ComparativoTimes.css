@@ -1,0 +1,378 @@
+.comparativo {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.comp-controles {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.comp-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.comp-chip {
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--texto-suave);
+    cursor: pointer;
+}
+
+.comp-chip:hover {
+    border-color: var(--verde);
+    color: var(--verde);
+}
+
+.comp-chip.ativo {
+    background: var(--verde);
+    border-color: var(--verde);
+    color: white;
+}
+
+.comp-opcoes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.comp-alternar {
+    display: inline-flex;
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.comp-alternar button {
+    background: none;
+    border: none;
+    padding: 7px 14px;
+    font-size: 14px;
+    color: var(--texto-suave);
+    cursor: pointer;
+}
+
+.comp-alternar button + button {
+    border-left: 1px solid var(--borda);
+}
+
+.comp-alternar button.ativo {
+    background: var(--verde-claro);
+    color: var(--verde-escuro);
+    font-weight: 700;
+}
+
+.comp-nota {
+    font-size: 13px;
+    color: var(--texto-suave);
+}
+
+.comp-card {
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 18px;
+}
+
+/* ---------- Ranking ---------- */
+
+.comp-metricas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid var(--fundo);
+}
+
+.comp-metrica {
+    background: var(--fundo);
+    border: none;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 13px;
+    color: var(--texto-suave);
+    cursor: pointer;
+}
+
+.comp-metrica:hover {
+    color: var(--verde-escuro);
+}
+
+.comp-metrica.ativo {
+    background: var(--verde-claro);
+    color: var(--verde-escuro);
+    font-weight: 700;
+}
+
+.comp-titulo {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.comp-titulo h2 {
+    font-size: 19px;
+}
+
+.comp-titulo p {
+    font-size: 13px;
+    color: var(--texto-suave);
+    margin-top: 2px;
+}
+
+.comp-inverter {
+    background: none;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 13px;
+    color: var(--texto-suave);
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.comp-inverter:hover {
+    border-color: var(--verde);
+    color: var(--verde);
+}
+
+.comp-ranking-legenda {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--texto-suave);
+    margin-bottom: 8px;
+}
+
+.comp-legenda-barra {
+    display: inline-block;
+    width: 14px;
+    height: 10px;
+    border-radius: 2px;
+    background: var(--verde);
+}
+
+.comp-legenda-media {
+    display: inline-block;
+    width: 0;
+    height: 14px;
+    border-left: 2px dashed var(--texto-suave);
+    margin-left: 12px;
+}
+
+.comp-linha {
+    display: grid;
+    grid-template-columns: 34px 190px 1fr 96px;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--fundo);
+}
+
+.comp-linha:last-child {
+    border-bottom: none;
+}
+
+.comp-linha.sem-dado {
+    opacity: 0.55;
+}
+
+.comp-lugar {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--texto-suave);
+    text-align: right;
+}
+
+.comp-time {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--texto);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    min-width: 0;
+}
+
+.comp-time span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.comp-time:hover span {
+    color: var(--verde);
+    text-decoration: underline;
+}
+
+.comp-trilho {
+    position: relative;
+    height: 18px;
+    background: var(--fundo);
+    border-radius: 4px;
+}
+
+.comp-barra {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    background: var(--verde);
+    border-radius: 4px;
+}
+
+.comp-media {
+    position: absolute;
+    top: -3px;
+    bottom: -3px;
+    border-left: 2px dashed var(--texto-suave);
+}
+
+.comp-valor {
+    font-size: 14px;
+    font-weight: 700;
+    text-align: right;
+    white-space: nowrap;
+}
+
+.sem-dado .comp-valor {
+    font-weight: 400;
+    font-size: 12px;
+}
+
+/* ---------- Tabela ---------- */
+
+.comp-nota-tabela {
+    font-size: 13px;
+    color: var(--texto-suave);
+    margin-bottom: 12px;
+}
+
+.comp-tabela-caixa {
+    overflow-x: auto;
+}
+
+.comp-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.comp-tabela th {
+    background: var(--verde);
+    padding: 0;
+    vertical-align: bottom;
+}
+
+.comp-tabela th button {
+    width: 100%;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 10px 8px;
+    cursor: pointer;
+    min-width: 90px;
+}
+
+.comp-tabela th button:hover {
+    background: var(--verde-escuro);
+}
+
+.comp-tabela th.comp-col-time {
+    color: white;
+    font-size: 13px;
+    text-align: left;
+    padding: 10px 12px;
+}
+
+.comp-tabela td {
+    padding: 8px;
+    text-align: center;
+    border-bottom: 1px solid var(--fundo);
+    white-space: nowrap;
+    color: var(--texto-suave);
+}
+
+.comp-tabela td.comp-col-time {
+    text-align: left;
+    padding-left: 12px;
+}
+
+.comp-col-time {
+    position: sticky;
+    left: 0;
+    background: white;
+    min-width: 170px;
+}
+
+.comp-tabela tbody tr:hover td {
+    background: var(--verde-claro);
+}
+
+.comp-tabela td.comp-melhor {
+    color: var(--verde-escuro);
+    font-weight: 700;
+}
+
+@media (max-width: 640px) {
+    .comp-linha {
+        grid-template-columns: 30px 1fr 84px;
+        row-gap: 4px;
+    }
+
+    .comp-trilho {
+        grid-column: 2 / 4;
+        grid-row: 2;
+    }
+
+    .comp-titulo {
+        flex-direction: column;
+    }
+}
+
+/* abas "Times | Comparativo" no topo da página de times */
+.times-abas {
+    display: flex;
+    gap: 4px;
+    border-bottom: 2px solid var(--borda);
+    margin: 4px 0 16px;
+}
+
+.times-abas button {
+    background: none;
+    border: none;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -2px;
+    padding: 8px 14px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--texto-suave);
+    cursor: pointer;
+}
+
+.times-abas button:hover {
+    color: var(--verde);
+}
+
+.times-abas button.ativo {
+    color: var(--verde-escuro);
+    border-bottom-color: var(--verde);
+}

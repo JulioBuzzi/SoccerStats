@@ -1,0 +1,310 @@
+.est-detalhe {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.est-voltar {
+    background: none;
+    border: none;
+    color: var(--verde);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+}
+
+.est-voltar:hover {
+    text-decoration: underline;
+}
+
+/* foto grande com as informações por cima, na parte de baixo */
+.est-hero {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid var(--borda);
+}
+
+.est-hero-info {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 40px 24px 18px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.75));
+    color: white;
+}
+
+.est-hero-info h1 {
+    font-size: 30px;
+    line-height: 1.1;
+}
+
+.est-hero-info p {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+.est-hero-mandantes {
+    display: flex;
+    gap: 8px;
+}
+
+.est-hero-mandantes a {
+    display: flex;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 8px;
+    padding: 4px;
+}
+
+.est-hero-ranking {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.est-hero-ranking span {
+    font-size: 12px;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.18);
+    border-radius: 999px;
+    padding: 3px 10px;
+}
+
+.est-kpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(160px, 100%), 1fr));
+    gap: 12px;
+}
+
+.est-kpi {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 14px 16px;
+}
+
+.est-kpi span {
+    font-size: 13px;
+    color: var(--texto-suave);
+}
+
+.est-kpi strong {
+    font-size: 24px;
+}
+
+.est-grupos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+    gap: 16px;
+}
+
+.est-grupos-largos {
+    grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr));
+}
+
+.est-card {
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 18px 20px;
+    min-width: 0;
+}
+
+.est-card h2 {
+    font-size: 19px;
+    color: var(--verde-escuro);
+    margin-bottom: 8px;
+}
+
+.est-nota {
+    font-size: 13px;
+    color: var(--texto-suave);
+    margin-bottom: 8px;
+}
+
+.est-estatistica {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto;
+    column-gap: 12px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--fundo);
+}
+
+.est-estatistica:last-child {
+    border-bottom: none;
+}
+
+.est-estatistica-nome {
+    font-size: 15px;
+    color: var(--texto-suave);
+}
+
+.est-estatistica-valor {
+    grid-row: span 2;
+    align-self: center;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.est-estatistica-liga {
+    font-size: 14px;
+    color: #8A938D;
+}
+
+.est-recorde {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--fundo);
+}
+
+.est-recorde:last-child {
+    border-bottom: none;
+}
+
+.est-recorde span {
+    font-size: 14px;
+    color: var(--texto-suave);
+}
+
+.est-recorde a {
+    font-weight: 700;
+    color: var(--texto);
+    text-decoration: none;
+}
+
+.est-recorde a:hover {
+    color: var(--verde);
+    text-decoration: underline;
+}
+
+.est-recorde small {
+    font-weight: 400;
+    color: var(--texto-suave);
+}
+
+.est-tabela-caixa {
+    overflow-x: auto;
+    max-height: 380px;
+    overflow-y: auto;
+}
+
+.est-tabela {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.est-tabela th {
+    position: sticky;
+    top: 0;
+    background: white;
+    text-align: right;
+    font-size: 13px;
+    color: var(--texto-suave);
+    padding: 6px 8px;
+}
+
+.est-tabela td {
+    padding: 8px;
+    border-top: 1px solid var(--fundo);
+    text-align: right;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.est-tabela td:first-child,
+.est-tabela th:first-child {
+    text-align: left;
+}
+
+.est-nome {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--texto);
+    text-decoration: none;
+    white-space: normal;
+}
+
+.est-nome:hover {
+    color: var(--verde);
+    text-decoration: underline;
+}
+
+.est-jogos {
+    display: flex;
+    flex-direction: column;
+}
+
+.est-jogo {
+    display: grid;
+    grid-template-columns: 130px 1fr auto 1fr 130px;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 4px;
+    border-bottom: 1px solid var(--fundo);
+    color: var(--texto);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.est-jogo:hover {
+    background: var(--verde-claro);
+}
+
+.est-jogo-data,
+.est-jogo-publico {
+    font-size: 13px;
+    color: var(--texto-suave);
+}
+
+.est-jogo-publico {
+    text-align: right;
+}
+
+.est-jogo-time {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.est-jogo-time.casa {
+    justify-content: flex-end;
+}
+
+.est-jogo-placar {
+    font-weight: 700;
+    background: var(--fundo);
+    border-radius: 6px;
+    padding: 2px 10px;
+    white-space: nowrap;
+}
+
+@media (max-width: 640px) {
+    .est-hero-info h1 {
+        font-size: 24px;
+    }
+
+    .est-jogo {
+        grid-template-columns: 1fr auto 1fr;
+    }
+
+    .est-jogo-data {
+        grid-column: 1 / -1;
+    }
+
+    .est-jogo-publico {
+        display: none;
+    }
+}

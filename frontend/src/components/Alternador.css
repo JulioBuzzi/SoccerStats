@@ -1,0 +1,45 @@
+.alternador {
+    display: inline-flex;
+    flex-wrap: wrap;
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.alternador button {
+    background: none;
+    border: none;
+    padding: 7px 14px;
+    font-size: 14px;
+    color: var(--texto-suave);
+    cursor: pointer;
+}
+
+.alternador button + button {
+    border-left: 1px solid var(--borda);
+}
+
+.alternador button:hover {
+    color: var(--verde-escuro);
+}
+
+.alternador button.ativo {
+    background: var(--verde-claro);
+    color: var(--verde-escuro);
+    font-weight: 700;
+}
+
+/* linha com um alternador e um textinho explicando do lado */
+.linha-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+    margin: 4px 0 16px;
+}
+
+.linha-filtros > span {
+    font-size: 13px;
+    color: var(--texto-suave);
+}

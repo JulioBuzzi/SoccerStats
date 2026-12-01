@@ -1,0 +1,49 @@
+.lista-partidas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 12px;
+}
+
+.seletor-rodada {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin: 16px 0 24px;
+}
+
+.seletor-rodada span {
+    font-size: 20px;
+    font-weight: 600;
+    min-width: 120px;
+    text-align: center;
+}
+
+.seletor-rodada button {
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--verde);
+    border-radius: 50%;
+    background: white;
+    color: var(--verde);
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.seletor-rodada button:hover:not(:disabled) {
+    background: var(--verde);
+    color: white;
+}
+
+.seletor-rodada button:disabled {
+    border-color: #ccc;
+    color: #ccc;
+    cursor: not-allowed;
+}
+
+.rodada-status {
+    text-align: center;
+    font-size: 14px;
+    color: var(--texto-suave);
+    margin: -14px 0 18px;
+}

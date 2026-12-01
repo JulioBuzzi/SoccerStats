@@ -1,0 +1,21 @@
+.foto-estadio {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+    background: var(--fundo);
+}
+
+.foto-estadio-vazia {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(160deg, var(--verde) 0%, var(--verde-escuro) 100%);
+}
+
+.foto-estadio-vazia svg {
+    width: 45%;
+    max-width: 150px;
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.55);
+    stroke-width: 1.5;
+}

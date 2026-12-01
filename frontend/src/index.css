@@ -1,0 +1,27 @@
+:root {
+    --verde: #0E7A3E;
+    --verde-escuro: #0A5C2E;
+    --verde-claro: #E1F5EE;
+    --texto: #1A1A1A;
+    --texto-suave: #5B635D;
+    --fundo: #E9EDEA;
+    --borda: #D3DAD5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 24px;
+}

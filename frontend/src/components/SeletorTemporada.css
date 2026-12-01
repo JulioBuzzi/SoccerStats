@@ -1,0 +1,32 @@
+/* linha do topo da página: título de um lado, seletor do outro */
+.pagina-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.seletor-temporada {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--texto-suave);
+    font-size: 14px;
+}
+
+.seletor-temporada select {
+    background: white;
+    color: var(--verde-escuro);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.seletor-temporada select:hover {
+    border-color: var(--verde);
+}

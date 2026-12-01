@@ -1,0 +1,153 @@
+.analise {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.analise-card {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.analise-card h2 {
+    margin-bottom: 0;
+}
+
+.analise-numeros {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.analise-numeros div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    background: var(--fundo);
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+.analise-numeros span {
+    font-size: 12px;
+    color: var(--texto-suave);
+}
+
+.analise-numeros strong {
+    font-size: 20px;
+}
+
+.analise-numeros small {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--texto-suave);
+}
+
+.analise-nota {
+    font-size: 12px;
+    color: var(--texto-suave);
+}
+
+.analise-vazio {
+    color: var(--texto-suave);
+    font-size: 14px;
+}
+
+.analise-retrospecto {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: end;
+    text-align: center;
+}
+
+.analise-lado {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.analise-lado strong {
+    font-size: 28px;
+    line-height: 1.1;
+}
+
+.analise-lado span {
+    font-size: 12px;
+    color: var(--texto-suave);
+}
+
+.analise-gols {
+    text-align: center;
+    font-size: 13px;
+    color: var(--texto-suave);
+}
+
+.analise-jogos {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--fundo);
+}
+
+.analise-jogo {
+    display: grid;
+    /* data na esquerda e estádio na direita com a mesma largura, pra o placar ficar bem no meio do card */
+    grid-template-columns: 130px 1fr auto 1fr 130px;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 4px;
+    border-bottom: 1px solid var(--fundo);
+    color: var(--texto);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.analise-jogo:hover {
+    background: var(--verde-claro);
+}
+
+.analise-jogo-data {
+    font-size: 14px;
+    color: var(--texto-suave);
+}
+
+.analise-jogo-estadio {
+    font-size: 13px;
+    color: var(--texto-suave);
+    text-align: right;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.analise-jogo-time.casa {
+    text-align: right;
+}
+
+.analise-jogo-placar {
+    font-weight: 700;
+    background: var(--fundo);
+    border-radius: 6px;
+    padding: 2px 8px;
+    white-space: nowrap;
+}
+
+@media (max-width: 520px) {
+    .analise {
+        grid-template-columns: 1fr;
+    }
+
+    .analise-jogo {
+        grid-template-columns: 1fr auto 1fr;
+    }
+
+    .analise-jogo-data {
+        grid-column: 1 / -1;
+    }
+
+    .analise-jogo-estadio {
+        display: none;
+    }
+}

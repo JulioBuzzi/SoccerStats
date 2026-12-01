@@ -1,0 +1,173 @@
+.stat {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--fundo);
+}
+
+.stat:last-child {
+    border-bottom: none;
+}
+
+.stat-topo {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.stat-nome {
+    font-size: 15px;
+    color: var(--texto-suave);
+}
+
+.stat-valor {
+    font-size: 18px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* barra: o preenchimento é o valor, o tracinho escuro é a média da liga */
+.stat-barra {
+    position: relative;
+    height: 8px;
+    background: var(--fundo);
+    border-radius: 999px;
+}
+
+.stat-barra-valor {
+    height: 100%;
+    border-radius: 999px;
+    background: #7C8A83;
+}
+
+.stat-barra-valor.bom {
+    background: var(--verde);
+}
+
+.stat-barra-valor.ruim {
+    background: #D93636;
+}
+
+.stat-barra-valor.neutro {
+    background: #6B8FB8;
+}
+
+.stat-barra-valor.na-media {
+    background: #9AA6A0;
+}
+
+.stat-barra-valor.media-amarelo {
+    background: #E0A800;
+}
+
+.stat-barra-liga {
+    position: absolute;
+    top: -3px;
+    bottom: -3px;
+    width: 2px;
+    margin-left: -1px;
+    background: var(--texto);
+    border-radius: 2px;
+}
+
+.stat-rodape {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.stat-liga {
+    font-size: 13px;
+    color: #8A938D;
+}
+
+.stat-chip {
+    font-size: 12px;
+    font-weight: 700;
+    border-radius: 999px;
+    padding: 2px 8px;
+    white-space: nowrap;
+}
+
+.stat-chip.bom {
+    background: var(--verde-claro);
+    color: var(--verde-escuro);
+}
+
+.stat-chip.ruim {
+    background: #FBE3E3;
+    color: #A32727;
+}
+
+.stat-chip.neutro {
+    background: #E4ECF5;
+    color: #3D5F86;
+}
+
+.stat-chip.media-amarelo {
+    background: #FFF3C4;
+    color: #7A5B00;
+}
+
+.stat-chip.na-media {
+    background: var(--fundo);
+    color: var(--texto-suave);
+}
+
+/* título de card com ícone na frente */
+.titulo-icone {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.stat-legenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    font-size: 13px;
+    color: var(--texto-suave);
+}
+
+.stat-legenda span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.stat-legenda i {
+    display: inline-block;
+    width: 16px;
+    height: 8px;
+    border-radius: 999px;
+}
+
+.stat-legenda i.bom {
+    background: var(--verde);
+}
+
+.stat-legenda i.ruim {
+    background: #D93636;
+}
+
+.stat-legenda i.na-media {
+    background: #9AA6A0;
+}
+
+.stat-legenda i.media-amarelo {
+    background: #E0A800;
+}
+
+.stat-legenda i.neutro {
+    background: #6B8FB8;
+}
+
+.stat-legenda i.stat-legenda-liga {
+    width: 2px;
+    height: 14px;
+    border-radius: 2px;
+    background: var(--texto);
+}

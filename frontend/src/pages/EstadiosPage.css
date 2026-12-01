@@ -1,0 +1,134 @@
+.estadios-controles {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 4px 0 18px;
+}
+
+.estadios-controles p {
+    color: var(--texto-suave);
+}
+
+.estadios-ordenar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: var(--texto-suave);
+}
+
+.estadios-ordenar select {
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-size: 14px;
+    color: var(--texto);
+    cursor: pointer;
+}
+
+.estadios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(270px, 100%), 1fr));
+    gap: 16px;
+}
+
+.estadio-card {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    overflow: hidden;
+    color: inherit;
+    text-decoration: none;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.estadio-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.estadio-card-corpo {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 14px 16px 16px;
+}
+
+.estadio-card-titulo {
+    display: flex;
+    flex-direction: column;
+}
+
+.estadio-card-nome {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.estadio-card-capacidade {
+    font-size: 13px;
+    color: var(--texto-suave);
+}
+
+.estadio-card-mandantes {
+    display: flex;
+    gap: 6px;
+    min-height: 22px;
+}
+
+.estadio-card-numeros {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+.estadio-card-numeros div {
+    display: flex;
+    flex-direction: column;
+    background: var(--fundo);
+    border-radius: 8px;
+    padding: 8px 10px;
+}
+
+.estadio-card-numeros strong {
+    font-size: 16px;
+}
+
+.estadio-card-numeros span {
+    font-size: 12px;
+    color: var(--texto-suave);
+}
+
+.estadio-card-ocupacao {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.estadio-card-ocupacao-topo {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--texto-suave);
+}
+
+.estadio-card-ocupacao-topo strong {
+    color: var(--texto);
+}
+
+.estadio-card-barra {
+    height: 8px;
+    background: var(--fundo);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.estadio-card-barra div {
+    height: 100%;
+    background: var(--verde);
+    border-radius: 999px;
+}
